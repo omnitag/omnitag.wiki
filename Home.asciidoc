@@ -1,0 +1,56 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+= Tag Spec
+
+== Event List
+
+=== Rubys
+1. ProductImpression
+
+2. ProductClick
+
+3. ProductDetailImpression
+
+4. 'RemoveFromCart'
+
+5. 'PromotionImpression'
+
+6. 'PromotionClick'
+
+7. 'Checkout'
+
+8. 'CheckoutOption'
+
+9. 'ClickMenu'
+
+10. 'ClickFooter'
+
+11. 'Filter'   (sidebar)
+
+12. 'Search'   (searchbox)
+
+13. CustomizeProduct
+
+=== Suntory
+1. ProductImpression
+
+2. ProductClick
+
+3. ProductDetailImpression
+
+4. 'RemoveFromCart'
+
+5. 'PromotionImpression'
+
+6. 'PromotionClick'
+
+7. 'Checkout'
+
+8. 'CheckoutOption'
+
+9. 'ClickMenu'
+
+10. 'ClickFooter'
+

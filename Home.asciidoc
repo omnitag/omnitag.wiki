@@ -13,6 +13,17 @@ toc::[]
 <script defer src="https://usergram.omniscientai.com/tag.js?id=rubys"></script> 
 ```
 
+== Tag inside JS
+```
+  (function() {
+    var el = document.createElement('script'); el.type = 'text/javascript';
+    el.async = true;
+    el.src = (('https:' == document.location.protocol) ? 'https://' : 'http://') + 
+             'usergram.omniscientai.com/tag.js?id=suntory';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(el, s);
+  })();
+```
+
 == Event List
 
 

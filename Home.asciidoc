@@ -3,6 +3,11 @@
 toc::[]
 
 = Tag Spec
+== Tag With CDN
+```
+<script defer src="//usergram-cdn.omniscientai.com/tag.js?id=qiaohu"></script>
+```
+
 
 == Event List
 

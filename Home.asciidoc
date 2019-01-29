@@ -5,12 +5,12 @@ toc::[]
 = Tag Spec
 == Tag with CDN
 ```
-<script defer src="//usergram-cdn.omniscientai.com/tag.js?id=qiaohu"></script>
+<script defer src="//usergram-cdn.omniscientai.com/tag.js?id=your-id"></script>
 ```
 
 == Tag with GIT CDN
 ```
-<script defer src="https://usergram.omniscientai.com/tag.js?id=rubys"></script> 
+<script defer src="https://usergram.omniscientai.com/tag.js?id=your-id"></script> 
 ```
 
 == Tag inside JS
@@ -19,7 +19,7 @@ toc::[]
     var el = document.createElement('script'); el.type = 'text/javascript';
     el.async = true;
     el.src = (('https:' == document.location.protocol) ? 'https://' : 'http://') + 
-             'usergram.omniscientai.com/tag.js?id=suntory';
+             'usergram.omniscientai.com/tag.js?id=your-id';
     var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(el, s);
   })();
 ```

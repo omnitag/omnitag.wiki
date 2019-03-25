@@ -59,7 +59,7 @@ toc::[]
 ```
 
 = Product Impressions
-
+* Live Demo: https://jsfiddle.net/n3ds4vpy/
 ```html
 <script>
   window.i13nData = {

@@ -107,6 +107,7 @@ toc::[]
     },
   };
 </script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
 ```
 
 = Product Clicks

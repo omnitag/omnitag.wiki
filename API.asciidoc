@@ -60,6 +60,34 @@ toc::[]
 
 = Product Impressions
 
+```html
+<script>
+ window.i13nData = {
+    tagId: 'test',
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp']
+      },
+    },
+    nextCallback: function() {
+      window.i13n.dispatch(
+        'action',
+        {
+          I13N: {
+            action: 'TestClickMenu',
+            label: {xxx: 'anything with object / string / array'},
+            category: 'TestCategory',
+            value: 123
+          }
+        }
+      );
+    },
+};
+</script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
+```
+
 = Product Clicks
 
 = Product Detail Impressions

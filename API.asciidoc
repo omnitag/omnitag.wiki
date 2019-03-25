@@ -57,3 +57,21 @@ toc::[]
 </script>
 <script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
 ```
+
+= Product Impressions
+
+= Product Clicks
+
+= Product Detail Impressions
+
+= Add / Remove from Cart
+
+= Promotion Impressions
+
+= Promotion Clicks
+
+= Checkout
+
+= Purchases
+
+= Refunds

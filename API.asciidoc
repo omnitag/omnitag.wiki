@@ -92,7 +92,7 @@ toc::[]
           category: 'Apparel',
           variant: 'Gray',
           list: 'Search Results',
-          position: 1,
+          position: 2,
         },
         {
           name: 'Donut Friday Scented T-Shirt',
@@ -101,7 +101,7 @@ toc::[]
           brand: 'Google',
           category: 'Apparel',
           variant: 'Black',
-          position: 2,
+          position: 1,
         },
       ],
     },

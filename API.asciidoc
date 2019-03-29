@@ -162,7 +162,7 @@ toc::[]
       },
     },
     i13nPage: {
-      p: 'category list',
+      fromP: 'category list',
       currencyCode: 'TWD',
       detailProducts: [
         {

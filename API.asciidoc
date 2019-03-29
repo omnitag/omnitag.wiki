@@ -172,8 +172,6 @@ toc::[]
           brand: 'Google',
           category: 'Apparel',
           variant: 'Gray',
-          list: 'Search Results',
-          position: 1,
         },
       ],
     },

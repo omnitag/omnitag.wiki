@@ -151,6 +151,36 @@ toc::[]
 ```
 
 = Product Detail Impressions
+```html
+<script>
+  window.i13nData = {
+    tagId: 'test',
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp'],
+      },
+    },
+    i13nPage: {
+      p: 'category list',
+      currencyCode: 'TWD',
+      detailProducts: [
+        {
+          name: 'Triblend Android T-Shirt', // Name or ID is required.
+          id: '12345',
+          price: '15.25',
+          brand: 'Google',
+          category: 'Apparel',
+          variant: 'Gray',
+          list: 'Search Results',
+          position: 1,
+        },
+      ],
+    },
+  };
+</script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
+```
 
 = Add / Remove from Cart
 

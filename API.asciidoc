@@ -241,6 +241,7 @@ toc::[]
 ```
 
 = Promotion Impressions
+* Live link: https://jsfiddle.net/1pnadyh0/
 ```html
 <script>
   window.i13nData = {

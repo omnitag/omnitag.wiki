@@ -182,7 +182,7 @@ toc::[]
 ```
 
 = Add / Remove from Cart
-* https://jsfiddle.net/y3d4Lf7s/
+* Live demo: https://jsfiddle.net/y3d4Lf7s/
 ```html
 <button id="add">Add To Cart</button>
 <button id="remove">Remove From Cart</button>
@@ -241,7 +241,7 @@ toc::[]
 ```
 
 = Promotion Impressions
-* Live link: https://jsfiddle.net/1pnadyh0/
+* Live demo: https://jsfiddle.net/1pnadyh0/
 ```html
 <script>
   window.i13nData = {
@@ -273,6 +273,39 @@ toc::[]
 ```
 
 = Promotion Clicks
+```html
+<button id="my-promotion">Click Promotion</button>
+<script>
+  window.i13nData = {
+    tagId: 'test',
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp'],
+      },
+    },
+    nextCallback: function() {
+      var promo = document.getElementById('my-promotion');
+      promo.addEventListener('click', function() {
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'ClickPromotion',
+            promotions: [
+              {
+                id: 'promoObj.id', // Name or ID is required.
+                name: 'promoObj.name',
+                creative: 'promoObj.creative',
+                position: 'promoObj.pos',
+              },
+            ],
+          },
+        });
+      });
+    },
+  };
+</script>
+```
+
 
 = Checkout
 

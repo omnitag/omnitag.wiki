@@ -182,6 +182,62 @@ toc::[]
 ```
 
 = Add / Remove from Cart
+```html
+<button id="add">Add To Cart</button>
+<button id="remove">Remove From Cart</button>
+<script>
+  window.i13nData = {
+    tagId: 'test',
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp'],
+      },
+    },
+    nextCallback: function() {
+      var oAdd = document.getElementById('add');
+      var oRemove = document.getElementById('remove');
+      oAdd.addEventListener('click', function() {
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'AddToCart',
+            products: [
+              {
+                name: 'Triblend Android T-Shirt',
+                id: '12345',
+                price: '15.25',
+                brand: 'Google',
+                category: 'Apparel',
+                variant: 'Gray',
+                quantity: 1,
+              },
+            ],
+          },
+        });
+      });
+      oRemove.addEventListener('click', function() {
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'RemoveFromCart',
+            products: [
+              {
+                name: 'Triblend Android T-Shirt',
+                id: '12345',
+                price: '15.25',
+                brand: 'Google',
+                category: 'Apparel',
+                variant: 'Gray',
+                quantity: 1,
+              },
+            ],
+          },
+        });
+      });
+    },
+  };
+</script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
+```
 
 = Promotion Impressions
 

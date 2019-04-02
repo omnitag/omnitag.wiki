@@ -362,7 +362,53 @@ Payment:
 <script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
 ```
 
-
 = Purchases
+```html
+<script>
+  (function() {
+    var products = [
+      {
+        // List of productFieldObjects.
+        name: 'Triblend Android T-Shirt', // Name or ID is required.
+        id: '12345',
+        price: '15.25',
+        brand: 'Google',
+        category: 'Apparel',
+        variant: 'Gray',
+        quantity: 1,
+        coupon: '', // Optional fields may be omitted or set to empty string.
+      },
+      {
+        name: 'Donut Friday Scented T-Shirt',
+        id: '67890',
+        price: '33.75',
+        brand: 'Google',
+        category: 'Apparel',
+        variant: 'Black',
+        quantity: 1,
+      },
+    ];
+    window.i13nData = {
+      tagId: 'test',
+      tag: {
+        gtag: {
+          enabled: true,
+          downstreams: ['mp'],
+        },
+      },
+      i13nPage: {
+        purchaseId: 'T12345',
+        affiliation: 'Online Store',
+        revenue: '35.43', // Total transaction value (incl. tax and shipping)
+        tax: '4.90',
+        shipping: '5.99',
+        coupon: 'SUMMER_SALE',
+        products: products,
+      },
+    };
+  })();
+</script>
+```
+
 
 = Refunds

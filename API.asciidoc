@@ -364,7 +364,7 @@ Payment:
 
 = Purchases
 ```html
-* Live demo: 
+* Live demo: https://jsfiddle.net/ye8owstr/
 
 <script>
   (function() {

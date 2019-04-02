@@ -310,7 +310,7 @@ toc::[]
 ```
 
 = Checkout
-
+* Live Demo: https://jsfiddle.net/dt28ypa3/
 ```html
 Payment:
 <select id="pay">

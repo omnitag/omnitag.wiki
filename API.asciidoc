@@ -414,6 +414,7 @@ Payment:
 
 
 = Refunds
+* Live Demo: https://jsfiddle.net/kerfo4sa/
 ```html
 <button id="full">Full refund</button>
 <button id="partial">Partial refund</button>

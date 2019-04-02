@@ -350,7 +350,7 @@ Payment:
         sel.addEventListener('change', function() {
           var option = getOptionText(sel);
           window.i13n.dispatch('action', {I13N: {
-            action: 'SetPayment' // could use any custom event
+            action: 'SetPayment', // could use any custom event
             stepNo: 2,
             stepOption: option
           }});

@@ -364,6 +364,8 @@ Payment:
 
 = Purchases
 ```html
+* Live demo: <script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
+
 <script>
   (function() {
     var products = [

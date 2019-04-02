@@ -363,9 +363,8 @@ Payment:
 ```
 
 = Purchases
-```html
 * Live demo: https://jsfiddle.net/ye8owstr/
-
+```html
 <script>
   (function() {
     var products = [

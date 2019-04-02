@@ -309,8 +309,57 @@ toc::[]
 <script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
 ```
 
-
 = Checkout
+
+```html
+Payment:
+<select id="pay">
+  <option>Choose One</option>
+  <option>ATM</option>
+  <option>Credit Card</option>
+</select>
+
+<script>
+  var products = [
+    {
+      name: 'Triblend Android T-Shirt',
+      id: '12345',
+      price: '15.25',
+      brand: 'Google',
+      category: 'Apparel',
+      variant: 'Gray',
+      quantity: 1,
+    },
+  ];
+  window.i13nData = {
+    tagId: 'test',
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp'],
+      },
+    },
+    i13nPage: {
+      stepNo: 1,
+      products: products,
+    },
+    nextCallback: function() {
+      var getOptionText = window.i13n.getElValue;
+      var sel = document.getElementById('pay');
+      sel.addEventListener('change', function() {
+        var option = getOptionText(sel);
+        window.i13n.dispatch('action', {I13N: {
+          action: 'SetPayment' // could use any custom event
+          stepNo: 2,
+          stepOption: option
+        }});
+      });
+    },
+  };
+</script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
+```
+
 
 = Purchases
 

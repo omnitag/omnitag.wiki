@@ -414,3 +414,49 @@ Payment:
 
 
 = Refunds
+```html
+<button id="full">Full refund</button>
+<button id="partial">Partial refund</button>
+<script>
+  (function() {
+    window.i13nData = {
+      tagId: 'test',
+      tag: {
+        gtag: {
+          enabled: true,
+          downstreams: ['mp'],
+        },
+      },
+      nextCallback: function() {
+        var oFull = document.getElementById('full');
+        var oPartial = document.getElementById('partial');
+        var dispatch = window.i13n.dispatch;
+
+        oFull.addEventListener('click', function() {
+          dispatch('action', {
+            I13N: {
+              action: 'Refund', // could be any action
+              refundId: 'T12345',
+            },
+          });
+        });
+
+        oPartial.addEventListener('click', function() {
+          dispatch('action', {
+            I13N: {
+              action: 'Refund', // could be any action
+              refundId: 'T12345',
+              products: [
+                {id: 'P4567', quantity: 1}, // Product ID and quantity. Required for partial refunds.
+                {id: 'P8901', quantity: 2},
+              ],
+            },
+          });
+        });
+
+      },
+    };
+  })();
+</script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
+```

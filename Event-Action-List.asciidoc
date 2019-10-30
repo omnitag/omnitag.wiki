@@ -3,8 +3,8 @@
 toc::[]
 
 == System event
-ClickProduct
-AddToCart
-RemoveFromCart
-ClickPromotion
-Refund
+* ClickProduct
+* AddToCart
+* RemoveFromCart
+* ClickPromotion
+* Refund

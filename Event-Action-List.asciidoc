@@ -1,3 +1,10 @@
 :toc:
 :toc-placement!:
 toc::[]
+
+== System event
+ClickProduct
+AddToCart
+RemoveFromCart
+ClickPromotion
+Refund

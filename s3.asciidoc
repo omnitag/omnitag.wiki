@@ -1,3 +1,7 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 == S3
 https://forums.aws.amazon.com/thread.jspa?threadID=74806
 

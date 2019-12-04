@@ -3,6 +3,7 @@
 toc::[]
 
 == System event
+* Lead
 * CompleteRegistration
 * ClickProduct
 * AddToCart

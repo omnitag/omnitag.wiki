@@ -3,6 +3,8 @@
 toc::[]
 
 == System event
+* UnSubscribe
+* Subscribe
 * Lead
 * CompleteRegistration
 * ClickProduct

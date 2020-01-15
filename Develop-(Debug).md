@@ -6,7 +6,7 @@
   j.async = true;
   j.setAttribute('data-host', 'usergram-cdn.omniscientai.com');
   j.setAttribute('data-ini-root', '/u');
-  j.src = '/tag.js?id=test';
+  j.src = '//usergram.omniscientai.com/tag.js?id=test';
   f.parentNode.insertBefore(j, f);
 })(window, document, 'script')
 </script>

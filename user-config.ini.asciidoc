@@ -5,7 +5,7 @@
 currencyCode=TWD
 ```
 
-# tagId (omnicha tag tracking id)
+# tagId (Omnicha tag tracking id 追蹤碼ID)
 ```
 tagId=OA-xxxxxxxx
 ```

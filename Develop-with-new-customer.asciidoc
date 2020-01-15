@@ -15,3 +15,7 @@ toc::[]
 * start develop server
 ** ./compile.sh s
 * Pink any unused js, and map it to https://localhost:7000/assets/tagDev.bundle.js
+
+=== Create user new configure
+* cp src/user/test.ini src/user/[user-id].ini
+

@@ -1,3 +1,7 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 = Script Tag
 == use html
 ```
@@ -17,6 +21,13 @@
 </script>
 ```
 
+= Add script tag for debug (custom host and ini)
+== use html
+```
+<script data-host="" data-ini-root="" src="//usergram.omniscientai.com/tag.js?id=test"></script>
+```
+
+== use js
 ```
 <script>
 (function(w, d, s) {
@@ -25,7 +36,7 @@
   j.async = true;
   j.setAttribute('data-host', 'usergram-cdn.omniscientai.com');
   j.setAttribute('data-ini-root', '/u');
-  j.src = '//usergram.omniscientai.com/tag.js?id=test';
+  j.src = '//localhost/tag.js?id=test';
   f.parentNode.insertBefore(j, f);
 })(window, document, 'script')
 </script>

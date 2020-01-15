@@ -24,7 +24,11 @@ toc::[]
 = Add script tag for debug (custom host and ini)
 == use html
 ```
-<script data-host="omnitag.omniscientai.com" data-ini-root="/u" src="//omnitag.omniscientai.com/tag.js?id=test"></script>
+<script
+  data-host="omnitag.omniscientai.com"
+  data-ini-root="/u"
+  src="//omnitag.omniscientai.com/tag.js?id=test">
+</script>
 ```
 
 == use js

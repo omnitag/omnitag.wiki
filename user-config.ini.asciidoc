@@ -9,3 +9,5 @@ currencyCode=TWD
 ```
 tagId=OA-xxxxxxxx
 ```
+
+# tag_xxx (Multi tag config 多個Tag設定)

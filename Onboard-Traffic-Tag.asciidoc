@@ -5,7 +5,7 @@ toc::[]
 = Script Tag
 == use html
 ```
-<script src="//usergram.omniscientai.com/tag.js?id=test"></script>
+<script src="//omnitag.omniscientai.com/tag.js?id=test"></script>
 ```
 
 == use js
@@ -15,7 +15,7 @@ toc::[]
   var f = d.getElementsByTagName(s)[0],
       j = d.createElement(s);
   j.async = true;
-  j.src = 'https://usergram.omniscientai.com/tag.js?id=test';
+  j.src = 'https://omnitag.omniscientai.com/tag.js?id=test';
   f.parentNode.insertBefore(j, f);
 })(window, document, 'script')
 </script>
@@ -24,7 +24,7 @@ toc::[]
 = Add script tag for debug (custom host and ini)
 == use html
 ```
-<script data-host="" data-ini-root="" src="//usergram.omniscientai.com/tag.js?id=test"></script>
+<script data-host="omnitag.omniscientai.com" data-ini-root="/u" src="//omnitag.omniscientai.com/tag.js?id=test"></script>
 ```
 
 == use js
@@ -34,7 +34,7 @@ toc::[]
   var f = d.getElementsByTagName(s)[0],
       j = d.createElement(s);
   j.async = true;
-  j.setAttribute('data-host', 'usergram-cdn.omniscientai.com');
+  j.setAttribute('data-host', 'omnitag.omniscientai.com');
   j.setAttribute('data-ini-root', '/u');
   j.src = '//localhost/tag.js?id=test';
   f.parentNode.insertBefore(j, f);

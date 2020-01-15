@@ -18,4 +18,5 @@ toc::[]
 
 === Create user new configure
 * cp src/user/test.ini src/user/[user-id].ini
-
+* support list
+https://developers.google.com/tag-manager/enhanced-ecommerce#data-layer

@@ -4,3 +4,5 @@ toc::[]
 
 = 1. Install charles
 * https://www.charlesproxy.com/
+* setup ssl proxy
+** https://www.charlesproxy.com/documentation/proxying/ssl-proxying/

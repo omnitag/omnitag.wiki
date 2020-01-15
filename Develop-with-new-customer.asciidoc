@@ -11,4 +11,7 @@ toc::[]
 * Add customer's host to ssl proxy
 
 === set map remote
+* checkout omnitag repository
+* start develop server
+** ./compile.sh s
 * Pink any unused js, and map it to https://localhost:7000/assets/tagDev.bundle.js

@@ -1,1 +1,5 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 = 1. install charles

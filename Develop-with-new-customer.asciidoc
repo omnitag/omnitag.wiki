@@ -4,9 +4,11 @@ toc::[]
 
 = 1. Install charles
 * https://www.charlesproxy.com/
+
 == ssl proxy
 * setup
 ** https://www.charlesproxy.com/documentation/proxying/ssl-proxying/
 * Add customer's host to ssl proxy
+
 === set map remote
 * Pink any unused js, and map it to https://localhost:7000/assets/tagDev.bundle.js

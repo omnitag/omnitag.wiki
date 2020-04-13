@@ -466,11 +466,22 @@ Payment:
 = Send User ID
 ```html
 <script>
+
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+<script>
 (function() {
-   var userid = 'xxx-001';
-   if (userid) {
-     window.i13n.dispatch({uid: userid})
-   }
+ var userid = 'xxx-001';
+ window.i13nData = {
+    tagId: 'test',
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp']
+      },
+    },
+    uid: userid
+ };
 })();
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>

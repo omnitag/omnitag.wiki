@@ -414,6 +414,7 @@ Payment:
 ```
 
 = Purchase through event
+* Live demo: https://jsfiddle.net/9wenj0b7/
 ```html
 <script>
 (function() {

@@ -25,7 +25,7 @@ toc::[]
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Send Action Beacon
+= Send Action (Event) Beacon
 
 * Live demo: https://jsfiddle.net/jy0q17mf/
 * Event tracking: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#events

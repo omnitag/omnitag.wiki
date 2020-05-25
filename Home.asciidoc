@@ -8,7 +8,6 @@ toc::[]
 <script defer src="//omnitag.omniscientai.com/tag.js?id=your-id"></script>
 ```
 
-
 == Tag inside JS
 ```
   (function() {
@@ -20,6 +19,8 @@ toc::[]
   })();
 ```
 
+== Integrate with gtm
+http://usergram.omniscientai.com/docs/gtm
 
 
 

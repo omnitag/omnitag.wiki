@@ -10,13 +10,7 @@ toc::[]
 ```html
 <script>
  window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp']
-      },
-    },
+    tagId: '[your-tag-id]',
     i13nPage: {
       p: 'home' 
     }
@@ -33,13 +27,7 @@ toc::[]
 ```html
 <script>
  window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp']
-      },
-    },
+    tagId: '[your-tag-id]',
     nextCallback: function() {
       window.i13n.dispatch(
         'action',
@@ -64,13 +52,7 @@ toc::[]
 ```html
 <script>
   window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp'],
-      },
-    },
+    tagId: '[your-tag-id]',
     i13nPage: {
       p: 'category list',
       currencyCode: 'TWD',
@@ -117,13 +99,7 @@ toc::[]
 <button id="my-product">click product</button>
 <script>
   window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp'],
-      },
-    },
+    tagId: '[your-tag-id]',
     nextCallback: function() {
       var prod = document.getElementById('my-product');
       prod.addEventListener('click', function() {
@@ -156,13 +132,7 @@ toc::[]
 ```html
 <script>
   window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp'],
-      },
-    },
+    tagId: '[your-tag-id]',
     i13nPage: {
       fromP: 'category list',
       currencyCode: 'TWD',
@@ -189,13 +159,7 @@ toc::[]
 <button id="remove">Remove From Cart</button>
 <script>
   window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp'],
-      },
-    },
+    tagId: '[your-tag-id]',
     nextCallback: function() {
       var oAdd = document.getElementById('add');
       var oRemove = document.getElementById('remove');
@@ -246,12 +210,7 @@ toc::[]
 ```html
 <script>
   window.i13nData = {
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp'],
-      },
-    },
+    tagId: '[your-tag-id]',
     i13nPage: {
       promotions: [
         {
@@ -280,13 +239,7 @@ toc::[]
 <button id="my-promotion">Click Promotion</button>
 <script>
   window.i13nData = {
-    tagId: 'test',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp'],
-      },
-    },
+    tagId: '[your-tag-id]',
     nextCallback: function() {
       var promo = document.getElementById('my-promotion');
       promo.addEventListener('click', function() {
@@ -334,13 +287,7 @@ Payment:
       },
     ];
     window.i13nData = {
-      tagId: 'test',
-      tag: {
-        gtag: {
-          enabled: true,
-          downstreams: ['mp'],
-        },
-      },
+      tagId: '[your-tag-id]',
       i13nPage: {
         stepNo: 1,
         products: products,
@@ -441,13 +388,7 @@ Payment:
     }
   ];
   window.i13nData = {
-    tagId: "test",
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ["mp"]
-      }
-    },
+    tagId: "[your-tag-id]",
     nextCallback: function() {
       window.i13n.dispatch("action", {
         I13N: {
@@ -476,13 +417,7 @@ Payment:
 <script>
   (function() {
     window.i13nData = {
-      tagId: 'test',
-      tag: {
-        gtag: {
-          enabled: true,
-          downstreams: ['mp'],
-        },
-      },
+      tagId: '[your-tag-id]',
       nextCallback: function() {
         var oFull = document.getElementById('full');
         var oPartial = document.getElementById('partial');
@@ -524,7 +459,7 @@ Payment:
 (function() {
  var userid = 'xxx-001';
  window.i13nData = {
-    tagId: 'test',
+    tagId: '[your-tag-id]',
     tag: {
       gtag: {
         enabled: true,

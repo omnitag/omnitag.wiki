@@ -522,24 +522,31 @@ Shipping:
 ```
 
 == Complete Registration
-* Live Demo: 
+* Live Demo: https://jsfiddle.net/zjbofdnx/
 
 ```html
+User Email: <input name="email" id="email" />
+<button id="reg">Do Register</button>
+
 <script>
  window.i13nData = {
     tagId: '[your-tag-id]',
     nextCallback: function() {
-      window.i13n.dispatch(
-        'action',
-        {
-          I13N: {
-            action: 'CompleteRegistration',
-            label: {
-              email: 'user.name@user-email-host.xxx', // optional
-            },
+      var oReg = document.getElementById('reg');
+      var oEmail = document.getElementById('email');
+      oReg.addEventListener('click', function(){
+        window.i13n.dispatch(
+          'action',
+          {
+            I13N: {
+              action: 'CompleteRegistration',
+              label: {
+                email: oEmail.value, // optional
+              },
+            }
           }
-        }
-      );
+        ); 
+      });
     }
 };
 </script>

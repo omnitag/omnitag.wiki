@@ -128,7 +128,7 @@ toc::[]
 ```
 
 = Product Detail Impressions
-* Live Demo: https://jsfiddle.net/4kc1uphx/
+* Live Demo (v2): https://jsfiddle.net/1dh8xm0n/
 ```html
 <script>
   window.i13nData = {

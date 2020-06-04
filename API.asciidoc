@@ -496,7 +496,7 @@ Shipping:
 ```
 
 == Collect User Data
-* Live Demo: https://jsfiddle.net/5x1nv873/
+* Live Demo: https://jsfiddle.net/h8qo0zye/
 ```html
 <script>
  window.i13nData = {

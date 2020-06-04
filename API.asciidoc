@@ -479,7 +479,7 @@ Shipping:
 ```
 
 = Send User ID
-* Live Demo: https://jsfiddle.net/megvy4kw/
+* Live Demo: https://jsfiddle.net/5x1nv873/
 ```html
 <script>
 (function() {

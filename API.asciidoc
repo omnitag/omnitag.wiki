@@ -382,6 +382,8 @@ Shipping:
 == Purchase through event
 * Live demo: https://jsfiddle.net/9wenj0b7/
 ```html
+<button id="purchase">Do Purchase</button>
+
 <script>
 (function() {
   var products = [
@@ -409,17 +411,20 @@ Shipping:
   window.i13nData = {
     tagId: "[your-tag-id]",
     nextCallback: function() {
-      window.i13n.dispatch("action", {
-        I13N: {
-          action: "Purchase",
-          purchaseId: "T12345",
-          affiliation: "Online Store",
-          revenue: "35.43", // Total transaction value (incl. tax and shipping)
-          tax: "4.90",
-          shipping: "5.99",
-          coupon: "SUMMER_SALE",
-          products: products
-        }
+      var dPurchase = document.getElementById('purchase');
+      dPurchase.addEventListener('click', function(){
+        window.i13n.dispatch("action", {
+          I13N: {
+            action: "Purchase",
+            purchaseId: "T12345",
+            affiliation: "Online Store",
+            revenue: "35.43", // Total transaction value (incl. tax and shipping)
+            tax: "4.90",
+            shipping: "5.99",
+            coupon: "SUMMER_SALE",
+            products: products
+          }
+        });
       });
     }
   };

@@ -4,7 +4,7 @@ toc::[]
 
 = Send View Beacon With Content Group xxx
 
-* Live demo (v2): https://jsfiddle.net/rwftqhp9/
+* Live demo (v2): https://jsfiddle.net/8yr5Lad7/
 * Content Group: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#cg_
 
 ```html

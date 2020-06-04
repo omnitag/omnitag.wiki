@@ -233,7 +233,7 @@ toc::[]
 ```
 
 = Promotion Clicks
-* Live demo: https://jsfiddle.net/shgzbcL5/
+* Live demo (v2): https://jsfiddle.net/7aw65njv/
 
 ```html
 <button id="my-promotion">Click Promotion</button>

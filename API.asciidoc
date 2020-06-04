@@ -4,7 +4,7 @@ toc::[]
 
 = Send View Beacon With Content Group xxx
 
-* Live demo (v2): https://jsfiddle.net/8yr5Lad7/
+* Live demo (v3): https://jsfiddle.net/8yr5Lad7/
 * Content Group: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#cg_
 
 ```html
@@ -21,7 +21,7 @@ toc::[]
 
 = Send Action (Event) Beacon
 
-* Live demo (v2): https://jsfiddle.net/52s1bvx8/
+* Live demo (v3): https://jsfiddle.net/6ga4wz1u/
 * Event tracking: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#events
 
 ```html

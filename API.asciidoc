@@ -496,7 +496,7 @@ Shipping:
 ```
 
 == Collect User Data
-* Live Demo: https://jsfiddle.net/m2g0nyod/
+* Live Demo: https://jsfiddle.net/k24xgvap/
 ```html
 <script>
  window.i13nData = {
@@ -508,7 +508,7 @@ Shipping:
           I13N: {
             action: 'Lead',
             label: {
-              email: 'user.name@user-email-host.xxx'
+              email: 'user.name@user-email-host.xxx',
               siteId: 'your-site-id',
             },
           }

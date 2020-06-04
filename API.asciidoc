@@ -497,6 +497,7 @@ Shipping:
 
 == Collect User Data
 * Live Demo: https://jsfiddle.net/k24xgvap/
+
 ```html
 <script>
  window.i13nData = {
@@ -510,6 +511,31 @@ Shipping:
             label: {
               email: 'user.name@user-email-host.xxx',
               siteId: 'your-site-id',
+            },
+          }
+        }
+      );
+    }
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
+== Complete Registration
+* Live Demo: 
+
+```html
+<script>
+ window.i13nData = {
+    tagId: '[your-tag-id]',
+    nextCallback: function() {
+      window.i13n.dispatch(
+        'action',
+        {
+          I13N: {
+            action: 'CompleteRegistration',
+            label: {
+              email: 'user.name@user-email-host.xxx', // optional
             },
           }
         }

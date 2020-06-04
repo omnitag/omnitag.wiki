@@ -47,7 +47,7 @@ toc::[]
 ```
 
 = Product Impressions
-* Live Demo (v2): https://jsfiddle.net/qr94anx8/
+* Live Demo (v3): https://jsfiddle.net/29nb7pst/
 
 ```html
 <script>

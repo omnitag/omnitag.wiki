@@ -481,7 +481,7 @@ Shipping:
 = User
 
 == Send User ID
-* Live Demo (v2): https://jsfiddle.net/5x1nv873/
+* Live Demo (v2): https://jsfiddle.net/qa9rsg7u/
 ```html
 <script>
 (function() {
@@ -496,7 +496,7 @@ Shipping:
 ```
 
 == Collect User Data
-* Live Demo: https://jsfiddle.net/h8qo0zye/
+* Live Demo: https://jsfiddle.net/m2g0nyod/
 ```html
 <script>
  window.i13nData = {

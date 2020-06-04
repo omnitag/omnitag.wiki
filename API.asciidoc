@@ -435,7 +435,7 @@ Shipping:
 
 = Refunds
 
-* Live Demo (v2): https://jsfiddle.net/2stqc6jz/
+* Live Demo (v2): https://jsfiddle.net/bahky4cw/
 
 ```html
 <button id="full">Full refund</button>

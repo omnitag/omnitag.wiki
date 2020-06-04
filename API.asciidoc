@@ -326,9 +326,9 @@ Shipping:
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
-
-= Purchases through Pageview
-* Live demo: https://jsfiddle.net/ye8owstr/
+= Purchases
+== Purchases through Pageview
+* Live demo (v2): https://jsfiddle.net/v38f6nqu/
 ```html
 <script>
   (function() {
@@ -377,7 +377,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Purchase through event
+== Purchase through event
 * Live demo: https://jsfiddle.net/9wenj0b7/
 ```html
 <script>

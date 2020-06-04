@@ -478,7 +478,9 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Send User ID
+= User
+
+== Send User ID
 * Live Demo (v2): https://jsfiddle.net/5x1nv873/
 ```html
 <script>
@@ -492,3 +494,29 @@ Shipping:
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
+
+== Collect User Data
+* Live Demo: https://jsfiddle.net/5x1nv873/
+```html
+<script>
+ window.i13nData = {
+    tagId: '[your-tag-id]',
+    nextCallback: function() {
+      window.i13n.dispatch(
+        'action',
+        {
+          I13N: {
+            action: 'Lead',
+            label: {
+              email: 'user.name@user-email-host.xxx'
+              siteId: 'your-site-id',
+            },
+          }
+        }
+      );
+    }
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+

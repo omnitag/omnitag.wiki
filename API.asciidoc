@@ -153,7 +153,7 @@ toc::[]
 ```
 
 = Add / Remove from Cart
-* Live demo (v2): https://jsfiddle.net/3f1xtrpe/
+* Live demo (v3): https://jsfiddle.net/bw2hdr7m/
 ```html
 <button id="add">Add To Cart</button>
 <button id="remove">Remove From Cart</button>

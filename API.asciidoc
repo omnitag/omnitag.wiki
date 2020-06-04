@@ -355,7 +355,7 @@ Shipping:
       },
     ];
     window.i13nData = {
-      tagId: 'test',
+      tagId: '[your-tag-id]',
       tag: {
         gtag: {
           enabled: true,

@@ -486,12 +486,6 @@ Shipping:
  var userid = 'xxx-001';
  window.i13nData = {
     tagId: '[your-tag-id]',
-    tag: {
-      gtag: {
-        enabled: true,
-        downstreams: ['mp']
-      },
-    },
     uid: userid
  };
 })();

@@ -264,7 +264,7 @@ toc::[]
 ```
 
 = Checkout
-* Live Demo: https://jsfiddle.net/dt28ypa3/
+* Live Demo (v2): https://jsfiddle.net/acy4do2z/
 ```html
 Payment:
 <select id="pay">

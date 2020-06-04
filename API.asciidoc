@@ -206,7 +206,7 @@ toc::[]
 ```
 
 = Promotion Impressions
-* Live demo: https://jsfiddle.net/1pnadyh0/
+* Live demo (v2): https://jsfiddle.net/1pnadyh0/
 ```html
 <script>
   window.i13nData = {

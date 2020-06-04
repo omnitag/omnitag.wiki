@@ -21,7 +21,7 @@ toc::[]
 
 = Send Action (Event) Beacon
 
-* Live demo: https://jsfiddle.net/jy0q17mf/
+* Live demo (v2): https://jsfiddle.net/52s1bvx8/
 * Event tracking: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#events
 
 ```html

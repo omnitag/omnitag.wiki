@@ -94,7 +94,7 @@ toc::[]
 ```
 
 = Product Clicks
-* Live Demo (v2): https://jsfiddle.net/9e1tu68j/
+* Live Demo (v3): https://jsfiddle.net/sdr5awef/
 ```html
 <button id="my-product">click product</button>
 <script>

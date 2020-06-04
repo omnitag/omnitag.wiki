@@ -380,7 +380,7 @@ Shipping:
 ```
 
 == Purchase through event
-* Live demo: https://jsfiddle.net/9wenj0b7/
+* Live demo (v2): https://jsfiddle.net/xt6pLh70/
 ```html
 <button id="purchase">Do Purchase</button>
 

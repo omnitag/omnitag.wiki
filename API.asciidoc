@@ -273,6 +273,14 @@ Payment:
   <option>Credit Card</option>
 </select>
 
+Shipping:
+<select id="ship">
+  <option>Choose One</option>
+  <option>DHL</option>
+  <option>FedEx</option>
+  <option>UPS</option>
+</select>
+
 <script>
   (function(){
     var products = [
@@ -294,12 +302,21 @@ Payment:
       },
       nextCallback: function() {
         var getOptionText = window.i13n.getElValue;
-        var sel = document.getElementById('pay');
-        sel.addEventListener('change', function() {
-          var option = getOptionText(sel);
+        var pay = document.getElementById('pay');
+        pay.addEventListener('change', function() {
+          var option = getOptionText(pay);
           window.i13n.dispatch('action', {I13N: {
             action: 'SetPayment', // could use any custom event
             stepNo: 2,
+            stepOption: option
+          }});
+        });
+        var ship = document.getElementById('ship');
+        ship.addEventListener('change', function() {
+          var option = getOptionText(ship);
+          window.i13n.dispatch('action', {I13N: {
+            action: 'SetShip', // could use any custom event
+            stepNo: 3,
             stepOption: option
           }});
         });

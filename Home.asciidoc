@@ -20,7 +20,7 @@ toc::[]
   })();
 ```
 
-== Tag inside tag-app.js
+== Tag inside JS (tag-app.js)
 ```
   (function() {
     var doc = document;

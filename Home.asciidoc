@@ -11,11 +11,12 @@ toc::[]
 == Tag inside JS
 ```
   (function() {
-    var el = document.createElement('script'); el.type = 'text/javascript';
+    var doc = document;
+    var el = doc.createElement('script'); el.type = 'text/javascript';
     el.async = true;
-    el.src = (('https:' == document.location.protocol) ? 'https://' : 'http://') + 
+    el.src = (('https:' == doc.location.protocol) ? 'https://' : 'http://') + 
              'omnitag.omniscientai.com/tag.js?id=your-id';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(el, s);
+    var s = doc.getElementsByTagName('script')[0]; s.parentNode.insertBefore(el, s);
   })();
 ```
 

@@ -2,6 +2,21 @@
 :toc-placement!:
 toc::[]
 
+= window.i13n.dispatch explain
+* Syntax
+```
+window.i13n.dispatch('action', {/*optons*/});
+```
+* options
+
+[options="header"]
+|===
+| Key Name | type | Description | demo 
+| wait | int | This action will keep in localstorage first and You decide wait how many times. If set to 0, it will go in next page directly.| 
+|===
+
+
+
 = Send View Beacon With Content Group xxx
 
 * Live demo (v3): https://jsfiddle.net/8yr5Lad7/

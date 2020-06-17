@@ -33,7 +33,16 @@ window.i13nData = {
 == window.i13n.dispatch
 * Syntax
 ```
-window.i13n.dispatch('action', {/*optons*/});
+window.i13n.dispatch('action', {
+   wait: 0,
+   i13n: {
+     action: 'something',
+     label: {moreCustomData: 'any'},
+     category: 'event category',
+     value: 100, // could be any calculate number such as price
+     products: {...}
+   }
+});
 ```
 * options
 

@@ -39,8 +39,16 @@ window.i13n.dispatch('action', {/*optons*/});
 
 [options="header"]
 |===
-| Key Name | type | Description | demo 
-| wait | int | This action will keep in localstorage first and You decide wait how many times. If set to 0, it will go in next page directly.| 
+| Key Name | type | Description 
+| wait | int | This action will keep in localstorage first and You decide wait how many times. If set to 0, it will go in next page directly.
+| i13n | object | This is for beacon options, more detail could check following i3n options.
+|===
+
+* i13n
+
+[options="header"]
+|===
+| Key Name | type | Description 
 |===
 
 

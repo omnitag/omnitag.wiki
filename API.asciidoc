@@ -194,6 +194,41 @@ window.i13n.dispatch('action', {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+== Product Clicks with wait.
+* Live Demo (v1): https://jsfiddle.net/4kb7n6qz/
+```html
+<button id="my-product">click product</button>
+<script>
+  window.i13nData = {
+    tagId: '[your-tag-id]',
+    nextCallback: function() {
+      var prod = document.getElementById('my-product');
+      prod.addEventListener('click', function() {
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'ClickProduct',
+            p: 'Search Results',
+            products: [
+              {
+                name: 'Triblend Android T-Shirt', // Name or ID is required.
+                id: '12345',
+                price: '15.25',
+                brand: 'Google',
+                category: 'Apparel',
+                variant: 'Gray',
+                position: 1,
+              },
+            ],
+          },
+        });
+      });
+    },
+  };
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
+
 = Product Detail Impressions
 * Live Demo (v3): https://jsfiddle.net/vjkb1u7m/
 ```html

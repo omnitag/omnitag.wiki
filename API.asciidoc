@@ -436,6 +436,51 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+== Checkout through event
+```html
+<script>
+    var myProducts = [
+      {
+        // List of productFieldObjects.
+        name: 'Triblend Android T-Shirt', // Name or ID is required.
+        id: '12345',
+        price: '15.25',
+        brand: 'Google',
+        category: 'Apparel',
+        variant: 'Gray',
+        quantity: 1,
+        coupon: '', // Optional fields may be omitted or set to empty string.
+      },
+      {
+        name: 'Donut Friday Scented T-Shirt',
+        id: '67890',
+        price: '33.75',
+        brand: 'Google',
+        category: 'Apparel',
+        variant: 'Black',
+        quantity: 1,
+      },
+    ];
+ window.i13nData = {
+    tagId: '[your-tag-id]',
+    nextCallback: function() {
+      window.i13n.dispatch(
+        'action',
+        {
+          I13N: {
+            action: 'Checkout',
+            stepNo: 1,
+            stepOption: 'cash',
+            products: myProducts,
+          }
+        }
+      );
+    }
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
 = Purchases
 
 == Purchases through Pageview

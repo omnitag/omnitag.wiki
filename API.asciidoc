@@ -37,6 +37,7 @@ window.i13n.dispatch('action', {
    wait: 0,
    i13n: {
      action: 'something',
+     p: 'Some page which u tracking',
      label: {moreCustomData: 'any'},
      category: 'event category',
      value: 100, // could be any calculate number such as price
@@ -63,6 +64,7 @@ window.i13n.dispatch('action', {
 | category | string | event category
 | value | number | event number which calculable and measurable
 | products | array | related product list
+| p | string | Page name which u want to tracking. This will assign products category automatically if products not assign category.
 |===
 
 

@@ -49,6 +49,11 @@ window.i13n.dispatch('action', {/*optons*/});
 [options="header"]
 |===
 | Key Name | type | Description 
+| action | string | event action name
+| label  | string or object | Could put string or object, this field often put extra data 
+| category | string | event category
+| value | number | event number which calculable and measurable
+| products | array | related product list
 |===
 
 

@@ -196,6 +196,7 @@ window.i13n.dispatch('action', {
 
 == Product Clicks with wait.
 * Live Demo (v1): https://jsfiddle.net/4kb7n6qz/
+* more detail check <<windowi13ndispatch>>
 ```html
 <button id="my-product">click product</button>
 <script>

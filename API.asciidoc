@@ -206,6 +206,7 @@ window.i13n.dispatch('action', {
       var prod = document.getElementById('my-product');
       prod.addEventListener('click', function() {
         window.i13n.dispatch('action', {
+          wait: 0,
           I13N: {
             action: 'ClickProduct',
             p: 'Search Results',

@@ -42,7 +42,9 @@ window.i13n.dispatch('action', {
      label: {moreCustomData: 'any'},
      category: 'event category',
      value: 100, // could be any calculate number such as price
-     products: {...}
+     products: {...},
+     stepNo: 1,
+     stepOption: 'cash'
    }
 });
 ```

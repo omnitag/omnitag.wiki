@@ -4,7 +4,33 @@ toc::[]
 
 = Parameters Explain
 
-== window.i13n.dispatch explain
+== window.i13nData
+* Syntax
+```
+window.i13nData = {
+    tagId: '[your-tag-id]',
+    i13nPage: {},
+    nextCallback: function() {}
+};
+```
+* options
+
+[options="header"]
+|===
+| Key Name | type | Description
+| tagId | string | tracking tag id
+| i13nPage | object | page view options, more detail could check following i13nPage options.
+| nextCallback | function | This callback function will execute after tag_app.js library is ready, so it's possible run before page onload.
+|===
+
+* i13nPage
+
+[options="header"]
+|===
+| Key Name | type | Description
+|===
+
+== window.i13n.dispatch
 * Syntax
 ```
 window.i13n.dispatch('action', {/*optons*/});

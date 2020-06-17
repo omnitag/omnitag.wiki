@@ -2,7 +2,9 @@
 :toc-placement!:
 toc::[]
 
-= window.i13n.dispatch explain
+= Parameters Explain
+
+== window.i13n.dispatch explain
 * Syntax
 ```
 window.i13n.dispatch('action', {/*optons*/});

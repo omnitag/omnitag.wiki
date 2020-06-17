@@ -19,11 +19,12 @@ window.i13nData = {
 |===
 | Key Name | type | Description
 | tagId | string | tracking tag id
-| i13nPage | object | page view options, more detail could check following i13nPage options.
+| i13nPage | object | page view options, more detail could check following <<i13nPage>> options.
 | nextCallback | function | This callback function will execute after tag_app.js library is ready, so it's possible run before page onload.
+| uid | string | send back the user's membersn check <<send-user-id>>
 |===
 
-* i13nPage
+== i13nPage
 
 [options="header"]
 |===
@@ -51,10 +52,10 @@ window.i13n.dispatch('action', {
 |===
 | Key Name | type | Description 
 | wait | int | This action will keep in localstorage first and You decide wait how many times. If set to 0, it will go in next page directly.
-| i13n | object | This is for beacon options, more detail could check following i3n options.
+| i13n | object | This is for beacon options, more detail could check following <<i13n>> options. 
 |===
 
-* i13n
+== i13n
 
 [options="header"]
 |===

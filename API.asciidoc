@@ -77,6 +77,13 @@ window.i13n.dispatch('action', {
 | stepOption | string | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credcard 
 |===
 
+= What kind of event should I have?
+* Product Impressions
+* Product Clicks
+* Product Detail Impressions
+* Add / Remove from Cart
+* Checkout
+* Purchases
 
 
 = Send View Beacon With Content Group xxx

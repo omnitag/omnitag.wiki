@@ -77,6 +77,18 @@ window.i13n.dispatch('action', {
 | stepOption | string | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credcard 
 |===
 
+== Products
+[options="header"]
+|===
+| Key Name | type | Description 
+|===
+
+== Purchases
+[options="header"]
+|===
+| Key Name | type | Description 
+|===
+
 = What kind of event should I have?
 * Product Impressions
 +

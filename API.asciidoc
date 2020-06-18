@@ -566,7 +566,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Purchases Event
+= Purchases Beacon
 
 == Purchases through Pageview
 * Live demo (v2): https://jsfiddle.net/v38f6nqu/

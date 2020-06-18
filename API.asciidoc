@@ -861,7 +861,7 @@ window.i13n.dispatch("action", {
 });
 ```
 
-* Live Demo (v1):
+* Live Demo (v1): https://jsfiddle.net/9b7u4q0t/
 ```html
 Search: <input name="keyword" id="keyword" />
 <button id="submit" type="button">Go</button>

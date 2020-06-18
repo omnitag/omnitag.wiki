@@ -728,6 +728,29 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+= Submit a search
+```html
+<script>
+ window.i13nData = {
+    tagId: '[your-tag-id]',
+    nextCallback: function() {
+      window.i13n.dispatch(
+        'action',
+        {
+          I13N: {
+            action: 'Search',
+            label: {
+              search_string: '[your search keyword]',
+            },
+          }
+        }
+      );
+    }
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
 = User
 
 == Send User ID

@@ -98,7 +98,12 @@ window.i13n.dispatch('action', {
 |===
 | Key Name | type | Required | Description 
 | id | text | * | 
-
+| products | array | * | 
+| coupon | text | |
+| affiliation | text | | 
+| revenue | number | |
+| tax | number | |
+| shipping | number | |
 |===
 
 = What kind of event should I have?

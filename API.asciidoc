@@ -81,8 +81,8 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Required | Description 
-| id | text | * |
-| name | text | * |
+| id | text | *Yes | The product ID or SKU (e.g. P67890). *One of id or name must be set.*
+| name | text | *Yes |
 | brand | text |  |
 | category | text |  |
 | list | text | | 
@@ -97,8 +97,8 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Required | Description 
-| id | text | * | 
-| products | array | * | related product list  <<products>>
+| id | text | *Yes | 
+| products | array | *Yes | related product list  <<products>>
 | coupon | text | |
 | affiliation | text | | 
 | revenue | number | |

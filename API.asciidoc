@@ -78,6 +78,7 @@ window.i13n.dispatch('action', {
 | label  | text or object | Could put string or object, this field often put extra data 
 | category | text | event category
 | value | number | event number which calculable and measurable
+| currencyCode | text | related currency code
 | products | array | related product list  <<products>>
 | p | text | Page name which u want to tracking. This will assign products category automatically if products not assign category.
 | stepNo | integer | Tracking Checkout step in which step.

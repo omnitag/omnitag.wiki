@@ -20,9 +20,9 @@ window.i13nData = {
 |===
 | Key Name | type | Description
 | tagId | string | tracking tag id
+| uid | string | send back the user's membersn check <<send-user-id>>
 | i13nPage | object | page view options, more detail could check following <<i13nPage>> options.
 | nextCallback | function | This callback function will execute after tag_app.js library is ready, so it's possible run before page onload.
-| uid | string | send back the user's membersn check <<send-user-id>>
 |===
 
 == i13nPage

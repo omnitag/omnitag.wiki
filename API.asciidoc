@@ -175,10 +175,14 @@ User use any web site search engine to search products.
 sample code: <<submit-a-search>>
 
 = Send View Beacon With Content Group xxx
-
-* Live demo (v3): https://jsfiddle.net/8yr5Lad7/
 * Content Group: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#cg_
-
+* Syntax
+```
+i13nPage: {
+   p: '[your-content-group]'
+}:
+```
+* Live demo (v3): https://jsfiddle.net/8yr5Lad7/
 ```html
 <script>
  window.i13nData = {
@@ -192,10 +196,22 @@ sample code: <<submit-a-search>>
 ```
 
 = Send Action (Event) Beacon
-
-* Live demo (v3): https://jsfiddle.net/6ga4wz1u/
 * Event tracking: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#events
-
+* Syntax
+```
+window.i13n.dispatch( 'action', {
+   I13N: {
+     action: '[your-action-name]',
+     label: '[use-string]', //use string
+     label: { // use object
+       'your-key': 'user value'
+     },
+     category: '[your-category]',
+     value: 123, // must be number (any of measurable value)
+   }
+});
+```
+* Live demo (v3): https://jsfiddle.net/6ga4wz1u/
 ```html
 <script>
  window.i13nData = {

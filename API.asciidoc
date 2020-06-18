@@ -373,6 +373,14 @@ window.i13n.dispatch('action', {
 
 
 = Product Detail Impressions
+* Syntax  (detailProducts same with <<products>>)
+```
+i13nPage: {
+   fromP: '[from which page]',
+   currencyCode: '[your-currency-code]',
+   detailProducts: '[product-list]',
+}
+```
 * Live Demo (v3): https://jsfiddle.net/vjkb1u7m/
 ```html
 <script>
@@ -398,6 +406,25 @@ window.i13n.dispatch('action', {
 ```
 
 = Add / Remove from Cart
+* Syntax
+** add to cart
+```
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'AddToCart',
+            products: [/*your products*/]
+          }
+        }
+```
+** remove from cart
+```
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'RemoveFromCart',
+            products: [/*your products*/]
+          }
+        }
+```
 * Live demo (v3): https://jsfiddle.net/bw2hdr7m/
 ```html
 <button id="add">Add To Cart</button>

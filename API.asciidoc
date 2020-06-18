@@ -730,22 +730,25 @@ Shipping:
 
 = Submit a search
 ```html
+Search: <input name="keyword" id="keyword" />
+<button id="submit" type="button">Go</button>
 <script>
- window.i13nData = {
-    tagId: '[your-tag-id]',
-    nextCallback: function() {
-      window.i13n.dispatch(
-        'action',
-        {
-          I13N: {
-            action: 'Search',
-            label: {
-              search_string: '[your search keyword]',
-            },
+window.i13nData = {
+  tagId: "[your-tag-id]",
+  nextCallback: function() {
+    var dKeyword = document.getElementById("keyword");
+    var dSubmit = document.getElementById("submit");
+    dSubmit.addEventListener("click", function() {
+      window.i13n.dispatch("action", {
+        I13N: {
+          action: "Search",
+          label: {
+            search_string: dKeyword.value
           }
         }
-      );
-    }
+      });
+    });
+  }
 };
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>

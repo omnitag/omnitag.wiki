@@ -153,10 +153,20 @@ sample code: <<checkout>>
 +
 The user completes the checkout process and submits their purchase.
 +
-sample code: <<checkout>>
+sample code: <<purchases-beacon>>
 
 * Complete Registration
++
+When user finish the registration.
++
+sample code: <<complete-registration>>
+
 * Integrate with MemberSN
++
+Mapping visit user with your web site member system.
+The membersn could be encode or plain, but it must be persistent and unique. 
++
+sample code: <<send-user-id>>
 
 
 = Send View Beacon With Content Group xxx

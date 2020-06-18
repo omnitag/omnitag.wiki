@@ -170,7 +170,7 @@ sample code: <<send-user-id>>
 
 1. Submit a search
 +
-User use any web site search engine to search product.
+User use any web site search engine to search products.
 +
 sample code: <<submit-a-search>>
 

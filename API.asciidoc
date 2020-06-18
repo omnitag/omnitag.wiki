@@ -80,7 +80,17 @@ window.i13n.dispatch('action', {
 == Products
 [options="header"]
 |===
-| Key Name | type | Description 
+| Key Name | type | Required | Description 
+| id | string | * |
+| name | string | * |
+| brand | string |  |
+| category | string |  |
+| list | string | | 
+| variant | string | |
+| coupon | string | |
+| price | number | |
+| quantity | integer | |
+| position | integer | |
 |===
 
 == Purchases

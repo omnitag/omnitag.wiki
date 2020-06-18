@@ -555,6 +555,17 @@ i13nPage: {
 ```
 
 = Checkout
+* Syntax
+```
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'Checkout',
+            stepNo: 1, //your step no
+            stepOption: '[any-step-data]',
+            products: [/*products*/],
+          }
+        );
+```
 * Live Demo (v2): https://jsfiddle.net/39qakds7/
 ```html
 Payment:
@@ -664,7 +675,21 @@ Shipping:
 ```
 
 = Purchases Beacon
-
+* Syntax
+```
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: "Purchase",
+            purchaseId: "[your-purchaseId]",
+            affiliation: "Online Store",
+            revenue: "35.43", // Total transaction value (incl. tax and shipping)
+            tax: "4.90",
+            shipping: "5.99",
+            coupon: "SUMMER_SALE",
+            products: [/*your products*/]
+          }
+        );
+```
 == Purchases through Pageview
 * Live demo (v2): https://jsfiddle.net/v38f6nqu/
 ```html
@@ -770,7 +795,16 @@ Shipping:
 ```
 
 = Refunds
-
+* Syntax
+```
+        window.i13n.dispatch('action', {
+          I13N: {
+              action: 'Refund', // could be any action
+              refundId: 'T12345',
+              products: [/* optional for partial refund */],
+          }
+        );
+```
 * Live Demo (v2): https://jsfiddle.net/bahky4cw/
 
 ```html

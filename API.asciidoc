@@ -79,11 +79,21 @@ window.i13n.dispatch('action', {
 
 = What kind of event should I have?
 * Product Impressions
++
+Tracking Product list. Such as Home page, Category page.
++
+sample code: <<send-view-beacon-with-content-group-xxx>>
+
 * Product Clicks
++ 
+Tracking the click in Product list.
+
 * Product Detail Impressions
 * Add / Remove from Cart
 * Checkout
 * Purchases
+* Complete Registration
+* Integrate with MemberSN
 
 
 = Send View Beacon With Content Group xxx

@@ -30,6 +30,10 @@ window.i13nData = {
 [options="header"]
 |===
 | Key Name | type | Description
+| products | array | related product list
+| p | string | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| stepNo | number | Tracking Checkout step in which step.
+| stepOption | string | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credcard 
 |===
 
 == window.i13n.dispatch

@@ -81,16 +81,24 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Required | Description 
-| id | text | *Yes | The product ID or SKU (e.g. P67890). *One of id or name must be set.*
-| name | text | *Yes |
-| brand | text |  |
-| category | text |  |
-| list | text | | 
-| variant | text | |
-| coupon | text | |
-| price | number | |
-| quantity | integer | |
-| position | integer | |
+| id | text | *Yes | The product ID (e.g. P67890). 
+
+  *One of id or name must be set.*
+| name | text | *Yes | The name of the product (e.g. Android T-Shirt).
+
+  *One of id or name must be set.*
+| brand | text |  | The brand associated with the product (e.g. Google).
+| category | text |  | The category to which the product belongs (e.g. Apparel). Use / as a delimiter to specify up to 5-levels of hierarchy (e.g. Apparel/Men/T-Shirts).
+| list | text | | The list or collection to which the product belongs (e.g. Search Results)
+| variant | text | | The variant of the product (e.g. Black).
+| coupon | text | | Any sales information associated with a product (e.g. SUMMER_SALE13).
+
+  *Use with purchase.*
+| price | number | | The price of a product (e.g. 29.20).
+| quantity | integer | | The quantity of a product (e.g. 2).
+
+  *Use with purchase.*
+| position | integer | | The product's position in a list or collection (e.g. 2).
 |===
 
 == Purchases

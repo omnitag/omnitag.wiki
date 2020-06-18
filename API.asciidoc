@@ -483,6 +483,12 @@ i13nPage: {
 ```
 
 = Promotion Impressions
+* Syntax
+```
+i13nPage: {
+   promotions: [/*your promotions list*/]
+}
+```
 * Live demo (v2): https://jsfiddle.net/b59tx63y/
 ```html
 <script>
@@ -510,8 +516,16 @@ i13nPage: {
 ```
 
 = Promotion Clicks
+* Syntax
+```
+        window.i13n.dispatch('action', {
+          I13N: {
+            action: 'ClickPromotion',
+            promotions: [/*your promotions list*/]
+          }
+        );
+```
 * Live demo (v2): https://jsfiddle.net/pxez8nvj/
-
 ```html
 <button id="my-promotion">Click Promotion</button>
 <script>

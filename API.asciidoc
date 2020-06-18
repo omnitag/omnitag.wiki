@@ -849,6 +849,19 @@ Shipping:
 ```
 
 = Submit a search
+* Syntax
+```
+window.i13n.dispatch("action", {
+  I13N: {
+    action: "Search",
+    label: {
+      search_string: "[your-search-keyword]"
+    }
+  }
+});
+```
+
+* Live Demo (v1):
 ```html
 Search: <input name="keyword" id="keyword" />
 <button id="submit" type="button">Go</button>

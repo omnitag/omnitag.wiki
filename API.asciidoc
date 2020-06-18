@@ -235,8 +235,15 @@ window.i13n.dispatch( 'action', {
 ```
 
 = Product Impressions
+* Syntax (impressions same with <<products>>)
+```
+i13nPage: {
+   p: '[your-default-category]',
+   currencyCode: '[your-currency-code]',
+   impressions: '[product-list]',
+}
+```
 * Live Demo (v3): https://jsfiddle.net/29nb7pst/
-
 ```html
 <script>
   window.i13nData = {
@@ -282,6 +289,16 @@ window.i13n.dispatch( 'action', {
 ```
 
 = Product Clicks
+* Syntax
+```
+window.i13n.dispatch('action', {
+   I13N: {
+      action: 'ClickProduct',
+      p: '[your-default-category]',
+      products: [{/*your product*/}]
+   }
+});
+```
 * Live Demo (v3): https://jsfiddle.net/sdr5awef/
 ```html
 <button id="my-product">click product</button>

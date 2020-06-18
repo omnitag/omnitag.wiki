@@ -19,9 +19,9 @@ window.i13nData = {
 [options="header"]
 |===
 | Key Name | type | Description
-| tagId | string | tracking tag id
-| uid | string | send back the user's membersn check <<send-user-id>>
-| i13nPage | object | page view options, more detail could check following <<i13nPage>> options.
+| tagId | text | tracking tag id
+| uid | text | send back the user's membersn check <<send-user-id>>
+| i13nPage | array | page view options, more detail could check following <<i13nPage>> options.
 | nextCallback | function | This callback function will execute after tag_app.js library is ready, so it's possible run before page onload.
 |===
 
@@ -32,8 +32,8 @@ window.i13nData = {
 | Key Name | type | Description
 | products | array | related product list
 | p | string | Page name which u want to tracking. This will assign products category automatically if products not assign category.
-| stepNo | number | Tracking Checkout step in which step.
-| stepOption | string | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credcard 
+| stepNo | integer | Tracking Checkout step in which step.
+| stepOption | text | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credit-card 
 |===
 
 == window.i13n.dispatch
@@ -81,13 +81,13 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Required | Description 
-| id | string | * |
-| name | string | * |
-| brand | string |  |
-| category | string |  |
-| list | string | | 
-| variant | string | |
-| coupon | string | |
+| id | text | * |
+| name | text | * |
+| brand | text |  |
+| category | text |  |
+| list | text | | 
+| variant | text | |
+| coupon | text | |
 | price | number | |
 | quantity | integer | |
 | position | integer | |
@@ -96,7 +96,9 @@ window.i13n.dispatch('action', {
 == Purchases
 [options="header"]
 |===
-| Key Name | type | Description 
+| Key Name | type | Required | Description 
+| id | text | * | 
+
 |===
 
 = What kind of event should I have?

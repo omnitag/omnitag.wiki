@@ -31,7 +31,7 @@ window.i13nData = {
 |===
 | Key Name | type | Description
 | products | array | related product list
-| p | string | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| p | text | Page name which u want to tracking. This will assign products category automatically if products not assign category.
 | stepNo | integer | Tracking Checkout step in which step.
 | stepOption | text | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credit-card 
 |===
@@ -67,14 +67,14 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Description 
-| action | string | event action name
-| label  | string or object | Could put string or object, this field often put extra data 
-| category | string | event category
+| action | text | event action name
+| label  | text or object | Could put string or object, this field often put extra data 
+| category | text | event category
 | value | number | event number which calculable and measurable
 | products | array | related product list
-| p | string | Page name which u want to tracking. This will assign products category automatically if products not assign category.
-| stepNo | number | Tracking Checkout step in which step.
-| stepOption | string | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credcard 
+| p | text | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| stepNo | integer | Tracking Checkout step in which step.
+| stepOption | text | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credit-card 
 |===
 
 == Products

@@ -137,7 +137,7 @@ sample: <<purchases-beacon>>
 
 
 
-= What kind of event should I have? (Basic Event)
+= What kind of beacons should I have? (Basic beacons)
 1. Product Impressions
 +
 Tracking Product list. Such as Home page, Category page orr Search result page.

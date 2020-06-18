@@ -690,6 +690,8 @@ Shipping:
           }
         );
 ```
+* more options <<purchases>>
+
 == Purchases through Pageview
 * Live demo (v2): https://jsfiddle.net/v38f6nqu/
 ```html

@@ -172,7 +172,7 @@ sample code: <<send-user-id>>
 +
 User use any web site search engine to search product.
 +
-sample code: <<send-user-id>>
+sample code: <<submit-a-search>>
 
 = Send View Beacon With Content Group xxx
 

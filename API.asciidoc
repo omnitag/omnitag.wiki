@@ -9,6 +9,7 @@ toc::[]
 ```
 window.i13nData = {
     tagId: '[your-tag-id]',
+    uid: '[your-member-sn]',
     i13nPage: {},
     nextCallback: function() {}
 };

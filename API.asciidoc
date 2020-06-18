@@ -122,6 +122,8 @@ window.i13n.dispatch('action', {
 Tracking Product list. Such as Home page, Category page.
 +
 sample code: <<product-impressions>>
++
+sample site: https://www.amazon.com/international-sales-offers/b/?ie=UTF8&node=15529609011&ref_=nav_cs_gb_intl[Amazon Product List,window=_blank]
 
 * Product Clicks
 + 

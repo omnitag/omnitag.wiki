@@ -151,7 +151,7 @@ sample code: <<checkout>>
 
 1. Purchases
 +
-The user completes the checkout process and submits their purchase.
+User completes the checkout process and submits their purchase.
 +
 sample code: <<purchases-beacon>>
 

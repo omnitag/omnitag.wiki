@@ -116,7 +116,7 @@ window.i13n.dispatch('action', {
 | shipping | number | | The shipping cost associated with the transaction.
 |===
 
-= What kind of event should I have?
+= What kind of event should I have? (Basic Event)
 1. Product Impressions
 +
 Tracking Product list. Such as Home page, Category page orr Search result page.

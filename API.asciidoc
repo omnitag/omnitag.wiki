@@ -905,8 +905,20 @@ window.i13nData = {
 ```
 
 == Collect User Data
-* Live Demo: https://jsfiddle.net/k24xgvap/
+* Syntax
+```
+window.i13n.dispatch("action", {
+  I13N: {
+    action: "Lead",
+    label: {
+      email: "[user.name@user-email-host.xxx]",
+      siteId: "[your-site-id]"
+    }
+  }
+});
+```
 
+* Live Demo: https://jsfiddle.net/k24xgvap/
 ```html
 <script>
  window.i13nData = {
@@ -931,8 +943,16 @@ window.i13nData = {
 ```
 
 == Complete Registration
-* Live Demo: https://jsfiddle.net/zjbofdnx/
+* Syntax
+```
+window.i13n.dispatch("action", {
+  I13N: {
+    action: "CompleteRegistration",
+  }
+});
+```
 
+* Live Demo: https://jsfiddle.net/zjbofdnx/
 ```html
 User Email: <input name="email" id="email" />
 <button id="reg">Do Register</button>

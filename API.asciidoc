@@ -90,6 +90,9 @@ window.i13n.dispatch('action', {
 |===
 
 === Purchases
+
+sample: <<purchases-beacon>>
+
 [options="header"]
 |===
 | Key Name | type | Required | Description 

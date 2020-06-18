@@ -169,6 +169,10 @@ The membersn could be encode or plain, but it must be persistent and unique.
 sample code: <<send-user-id>>
 
 1. Submit a search
++
+User use any web site search engine to search product.
++
+sample code: <<send-user-id>>
 
 = Send View Beacon With Content Group xxx
 

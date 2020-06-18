@@ -111,7 +111,7 @@ window.i13n.dispatch('action', {
 +
 Tracking Product list. Such as Home page, Category page.
 +
-sample code: <<send-view-beacon-with-content-group-xxx>>
+sample code: <<product-impressions>>
 
 * Product Clicks
 + 

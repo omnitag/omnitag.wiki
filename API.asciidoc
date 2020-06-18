@@ -117,57 +117,58 @@ window.i13n.dispatch('action', {
 |===
 
 = What kind of event should I have?
-* Product Impressions
+1. Product Impressions
 +
-Tracking Product list. Such as Home page, Category page and Search result page.
+Tracking Product list. Such as Home page, Category page orr Search result page.
 +
 sample code: <<product-impressions>>
 +
 sample site: https://www.amazon.com/international-sales-offers/b/?node=15529609011["Amazon Product List"]
 
-* Product Clicks
+1. Product Clicks
 + 
 A user expresses interest in this particular product by clicking on the product listing to view more details.
 +
 sample code: <<product-clicks>>
 
-* Product Detail Impressions
+1. Product Detail Impressions
 +
 After clicking on the product listing, a user views the product details page.
 +
 sample code: <<product-detail-impressions>>
 
-* Add / Remove from Cart
+1. Add / Remove from Cart
 +
 The user expresses intent to buy the item by adding it to a shopping cart.
 +
 sample code: <<add-remove-from-cart>>
 
-* Checkout
+1. Checkout
 +
 Check user is ready to begin the checkout process.
 +
 sample code: <<checkout>>
 
-* Purchases
+1. Purchases
 +
 The user completes the checkout process and submits their purchase.
 +
 sample code: <<purchases-beacon>>
 
-* Complete Registration
+1. Complete Registration
 +
 When user finish the registration.
 +
 sample code: <<complete-registration>>
 
-* Integrate with MemberSN
+1. Integrate with MemberSN
 +
 Mapping visit user with your web site member system.
 The membersn could be encode or plain, but it must be persistent and unique. 
 +
 sample code: <<send-user-id>>
 
+1. Submit a search
 
 = Send View Beacon With Content Group xxx
 

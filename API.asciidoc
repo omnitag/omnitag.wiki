@@ -73,16 +73,38 @@ window.i13n.dispatch('action', {
 
 [options="header"]
 |===
-| Key Name | type | Description 
-| action | text | event action name
-| label  | text or object | Could put string or object, this field often put extra data 
-| category | text | event category
-| value | number | event number which calculable and measurable
-| currencyCode | text | related currency code
-| products | array | related product list  <<products>>
-| p | text | Page name which u want to tracking. This will assign products category automatically if products not assign category.
-| stepNo | integer | Tracking Checkout step in which step.
-| stepOption | text | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credit-card 
+| Key Name | type | Required | Description 
+| action | text | | event action name
+| label  | text or object | | Could put string or object, this field often put extra data 
+| category | text | | event category
+| value | number | | event number which calculable and measurable
+| currencyCode | text | | related currency code
+| products | array | | related product list  <<products>>
+| p | text | | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| stepNo | integer | *Yes | Tracking Checkout step in which step.
+
+*Use with checkout*
+| stepOption | text | | The step value. for example when u in payment step, you could send which payment dose use choose such cash, credit-card 
+
+*Use with checkout*
+|===
+
+=== Purchases
+[options="header"]
+|===
+| Key Name | type | Required | Description 
+| purchaseId | text | *Yes | The transaction ID (e.g. T1234).
+
+*Required if the action type is purchase or refund*
+| refundId | text | *Yes | The transaction ID (e.g. T1234).
+
+*Required if the action type is purchase or refund*
+| products | array | *Yes | related product list  <<products>>
+| coupon | text | | Any sales information associated with the transaction.
+| affiliation | text | | The store or affiliation from which this transaction occurred (e.g. Google Store).
+| revenue | number | | Specifies the total revenue or grand total associated with the transaction (e.g. 11.99). This value may include shipping, tax costs, or other adjustments to total revenue that you want to include as part of your revenue calculations.
+| tax | number | | The total tax associated with the transaction.
+| shipping | number | | The shipping cost associated with the transaction.
 |===
 
 == Products
@@ -109,20 +131,8 @@ window.i13n.dispatch('action', {
 | position | integer | | The product's position in a list or collection (e.g. 2).
 |===
 
-== Purchases
-[options="header"]
-|===
-| Key Name | type | Required | Description 
-| id | text | *Yes | The transaction ID (e.g. T1234).
 
-*Required if the action type is purchase or refund*
-| products | array | *Yes | related product list  <<products>>
-| coupon | text | | Any sales information associated with the transaction.
-| affiliation | text | | The store or affiliation from which this transaction occurred (e.g. Google Store).
-| revenue | number | | Specifies the total revenue or grand total associated with the transaction (e.g. 11.99). This value may include shipping, tax costs, or other adjustments to total revenue that you want to include as part of your revenue calculations.
-| tax | number | | The total tax associated with the transaction.
-| shipping | number | | The shipping cost associated with the transaction.
-|===
+
 
 = What kind of event should I have? (Basic Event)
 1. Product Impressions

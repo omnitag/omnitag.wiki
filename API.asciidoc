@@ -105,13 +105,15 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Required | Description 
-| id | text | *Yes | 
+| id | text | *Yes | The transaction ID (e.g. T1234).
+
+*Required if the action type is purchase or refund*
 | products | array | *Yes | related product list  <<products>>
-| coupon | text | |
-| affiliation | text | | 
-| revenue | number | |
-| tax | number | |
-| shipping | number | |
+| coupon | text | | Any sales information associated with the transaction.
+| affiliation | text | | The store or affiliation from which this transaction occurred (e.g. Google Store).
+| revenue | number | | Specifies the total revenue or grand total associated with the transaction (e.g. 11.99). This value may include shipping, tax costs, or other adjustments to total revenue that you want to include as part of your revenue calculations.
+| tax | number | | The total tax associated with the transaction.
+| shipping | number | | The shipping cost associated with the transaction.
 |===
 
 = What kind of event should I have?

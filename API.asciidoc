@@ -77,7 +77,7 @@ window.i13n.dispatch('action', {
 | action | text | | Event action name
 | label  | text or object | | Event label, Could put string or object, this field often put extra data 
 | category | text | | Event category
-| value | number | | Event number which could calculable and measurable
+| value | number | | Event value which could calculable and measurable
 | currencyCode | text | | related currency code
 | products | array | | related product list  <<products>>
 | p | text | | Page name which u want to tracking. This will assign products category automatically if products not assign category.

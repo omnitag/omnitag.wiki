@@ -35,5 +35,6 @@ toc::[]
 == Integrate with gtm
 http://usergram.omniscientai.com/docs/gtm
 
-
+== Tool
+* https://www.convertonline.io/convert/query-string-to-json[Query String to JSON]
 

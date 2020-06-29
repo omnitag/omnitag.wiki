@@ -429,6 +429,40 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+== Product Detail Impressions through event
+* Live demo (v2): https://jsfiddle.net/yqa9ectk/
+```html
+<button id="btn">Send Product Detail</button>
+<script>
+window.i13nData = {
+  tagId: "[your-tag-id]",
+  nextCallback: function() {
+    var dBtn = document.getElementById("btn");
+    dBtn.addEventListener("click", function() {
+      window.i13n.dispatch("action", {
+        I13N: {
+          action: "ViewContent",
+          fromP: "category list",
+          currencyCode: "TWD",
+          detailProducts: [
+            {
+              name: "Triblend Android T-Shirt", // Name or ID is required.
+              id: "12345",
+              price: "15.25",
+              brand: "Google",
+              category: "Apparel",
+              variant: "Gray"
+            }
+          ]
+        }
+      });
+    });
+  }
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
 = Add / Remove from Cart
 * Syntax
 ** add to cart

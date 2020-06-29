@@ -80,7 +80,13 @@ window.i13n.dispatch('action', {
 | value | number | | Event value which could calculable and measurable
 | currencyCode | text | | related currency code
 | products | array | | related product list  <<products>>
+| impressions | array | | same with <<products>>
+| detailProducts | array | | same with <<products>>
+| promotions | array | | web site internal promotions
 | p | text | | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| fromP | text | | From which page, similar with p.
+
+*Use in product detail page* <<product-detail-impressions>>
 | stepNo | integer | *Yes | Tracking Checkout step in which step.
 
 *Use with checkout*

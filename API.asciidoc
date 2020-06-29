@@ -430,6 +430,17 @@ i13nPage: {
 ```
 
 == Product Detail Impressions through event
+* Syntax
+```
+window.i13n.dispatch( 'action', {
+   I13N: {
+     action: 'ViewContent', // must be ViewContent
+     detailProducts: "[your-product-list]", // required
+     fromP: "[your-from-page]", // optional
+     currencyCode: "[your-currency-code]", // optional
+   }
+});
+```
 * Live demo (v2): https://jsfiddle.net/yqa9ectk/
 ```html
 <button id="btn">Send Product Detail</button>

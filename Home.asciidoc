@@ -36,7 +36,7 @@ toc::[]
 http://usergram.omniscientai.com/docs/gtm
 
 == Integrate with shopify
-[Shopify]
+http://usergram.omniscientai.com/docs/shopify-tag-app
 
 == Tool
 * https://www.convertonline.io/convert/query-string-to-json[Query String to JSON]

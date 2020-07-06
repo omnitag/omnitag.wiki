@@ -1048,3 +1048,6 @@ User Email: <input name="email" id="email" />
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+== Handle quick redirect.
+Sometime page will jump to next page quickly. In that case, it could use wait parameter to handle it.
+

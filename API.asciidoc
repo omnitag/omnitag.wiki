@@ -1049,5 +1049,5 @@ User Email: <input name="email" id="email" />
 ```
 
 == Handle quick redirect.
-Sometime page will jump to next page quickly. In that case, it could use wait parameter to handle it.
-
+Sometime page will jump to next page quickly. In that case, it could use <<windowi13ndispatch, wait>> parameter to handle it.
+Example for how to use wait <<product-clicks-with-wait>>

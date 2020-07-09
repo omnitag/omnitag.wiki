@@ -25,7 +25,7 @@ curl --location --request POST 'https://omnisegment.com/ma_audience/import-audie
         "line_id": "line_id",
         "fcm_token": "fcm_token",
         "apns_token": "apns_token",
-        "is_subscriber": true,
+        "is_subscriber": "true",
         "is_active": true,
         "crm_pk": "1",
         "tags": "tag_a,tag_b,tag_c",

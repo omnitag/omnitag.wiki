@@ -80,9 +80,15 @@ window.i13n.dispatch('action', {
 | value | number | | Event value which could calculable and measurable
 | currencyCode | text | | related currency code
 | products | array | | related product list  <<products>>
-| impressions | array | | same with <<products>>
-| detailProducts | array | | same with <<products>>
-| promotions | array | | web site internal promotions
+| impressions | array | | This is same with <<products>>. 
+
+When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>. 
+| detailProducts | array | | This is same with <<products>>. 
+
+When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
+| promotions | array | | Web site internal promotions. 
+
+When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
 | p | text | | Page name which u want to tracking. This will assign products category automatically if products not assign category.
 | fromP | text | | From which page, similar with p.
 

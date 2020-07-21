@@ -276,7 +276,7 @@ window.i13n.dispatch( 'action', {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Product Impressions
+== Product Impressions
 * Syntax (impressions same with <<products>>)
 ```
 i13nPage: {
@@ -330,7 +330,7 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Product Clicks
+== Product Clicks
 * Syntax
 ```
 window.i13n.dispatch('action', {
@@ -634,7 +634,7 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Checkout
+== Checkout
 * Syntax
 ```
         window.i13n.dispatch('action', {

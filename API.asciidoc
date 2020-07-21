@@ -35,7 +35,11 @@ window.i13nData = {
 | impressions | array | same with <<products>>
 | detailProducts | array | same with <<products>>
 | promotions | array | web site internal promotions
-| p | text | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| p | text | Page name which you want to tracking. This will assign products category automatically if products not assign category.
+
+The value of a content group is hierarchical text delimited by '/".
+
+Example value: news/sports
 | fromP | text | From which page, similar with p.
 
 *Use in product detail page* <<product-detail-impressions>>

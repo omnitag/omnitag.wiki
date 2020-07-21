@@ -93,7 +93,11 @@ When use with event, the action value should be "ViewContent", such as <<product
 | promotions | array | | Web site internal promotions. 
 
 When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
-| p | text | | Page name which u want to tracking. This will assign products category automatically if products not assign category.
+| p | text | | Page name which you want to tracking. This will assign to products impression list automatically if products not assign list name.
+
+The value of a content group is hierarchical text delimited by '/".
+
+Example value: news/sports
 | fromP | text | | From which page, similar with p.
 
 *Use in product detail page* <<product-detail-impressions>>

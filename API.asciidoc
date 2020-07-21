@@ -215,7 +215,8 @@ User use any web site search engine to search products.
 +
 sample code: <<submit-a-search>>
 
-= Send View Beacon With Content Group xxx
+= Beacon Examples
+== Send View Beacon With Content Group xxx
 * Content Group: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#cg_
 * Syntax
 ```
@@ -236,7 +237,7 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Send Action (Event) Beacon
+== Send Action (Event) Beacon
 * Event tracking: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#events
 * Syntax
 ```
@@ -373,7 +374,8 @@ window.i13n.dispatch('action', {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-== Product Clicks with wait.
+
+=== Product Clicks with wait.
 * Live Demo (v1): https://jsfiddle.net/4kb7n6qz/
 * more detail check <<windowi13ndispatch>>
 ```html
@@ -410,7 +412,7 @@ window.i13n.dispatch('action', {
 ```
 
 
-= Product Detail Impressions
+== Product Detail Impressions
 * Syntax  (detailProducts same with <<products>>)
 ```
 i13nPage: {
@@ -443,7 +445,7 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-== Product Detail Impressions through event
+=== Product Detail Impressions through event
 * Syntax
 ```
 window.i13n.dispatch( 'action', {
@@ -488,7 +490,7 @@ window.i13nData = {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Add / Remove from Cart
+== Add / Remove from Cart
 * Syntax
 ** add to cart
 ```
@@ -560,7 +562,7 @@ window.i13nData = {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Promotion Impressions
+== Promotion Impressions
 * Syntax
 ```
 i13nPage: {
@@ -593,7 +595,7 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Promotion Clicks
+== Promotion Clicks
 * Syntax
 ```
         window.i13n.dispatch('action', {
@@ -707,7 +709,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-== Checkout through event
+=== Checkout through event
 ```html
 <script>
     var myProducts = [
@@ -752,7 +754,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Purchases Beacon
+== Purchases Beacon
 * Syntax
 ```
         window.i13n.dispatch('action', {
@@ -770,7 +772,7 @@ Shipping:
 ```
 * more options <<purchases>>
 
-== Purchases through Pageview
+=== Purchases through Pageview
 * Live demo (v2): https://jsfiddle.net/v38f6nqu/
 ```html
 <script>
@@ -820,7 +822,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-== Purchase through event
+=== Purchase through event
 * Live demo (v2): https://jsfiddle.net/xt6pLh70/
 ```html
 <button id="purchase">Do Purchase</button>
@@ -874,7 +876,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Refunds
+== Refunds
 * Syntax
 ```
         window.i13n.dispatch('action', {
@@ -928,7 +930,7 @@ Shipping:
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= Submit a search
+== Submit a search
 * Syntax
 ```
 window.i13n.dispatch("action", {
@@ -967,9 +969,9 @@ window.i13nData = {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-= User
+== User
 
-== Send User ID
+=== Send User ID
 * Live Demo (v2): https://jsfiddle.net/qa9rsg7u/
 ```html
 <script>
@@ -984,7 +986,7 @@ window.i13nData = {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-== Collect User Data
+=== Collect User Data
 * Syntax
 ```
 window.i13n.dispatch("action", {
@@ -1022,7 +1024,7 @@ window.i13n.dispatch("action", {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-== Complete Registration
+=== Complete Registration
 * Syntax
 ```
 window.i13n.dispatch("action", {

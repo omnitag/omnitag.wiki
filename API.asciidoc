@@ -23,6 +23,8 @@ window.i13nData = {
 | uid | text | send back the user's membersn check <<send-user-id>>
 | i13nPage | array | page view options, more detail could check following <<i13nPage>> options.
 | nextCallback | function | This callback function will execute after tag_app.js library is ready, so it's possible run before page onload.
+
+Example: <<send-action-event-beacon>>
 |===
 
 == i13nPage

@@ -192,7 +192,7 @@ Check user is ready to begin the checkout process.
 +
 sample code: <<checkout>>
 
-1. Purchases
+1. Purchases and Refund
 +
 User completes the checkout process and submits their purchase.
 +

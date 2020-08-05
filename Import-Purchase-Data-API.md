@@ -2,7 +2,7 @@
 
 An API endpoint for import audience's purchase history data
 
-## Required Feild:
+## Required Field:
 
 - tid: Organization id
 

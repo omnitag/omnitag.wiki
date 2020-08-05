@@ -196,7 +196,7 @@ sample code: <<checkout>>
 +
 User completes the checkout process and submits their purchase.
 +
-sample code: <<purchases-beacon>>
+sample code: <<purchases-beacon>>, <<refunds>>
 
 1. Complete Registration
 +

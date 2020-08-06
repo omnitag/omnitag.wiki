@@ -8,7 +8,10 @@ An API endpoint for import audience's purchase history data
 
 - api_key: Organization api key
 
-- data: Purchase data content. Allow fields: `['member_sn', 'datetime', 'transaction_id', 'transaction_revenue', 'products', 'products_quantity', 'coupon', 'source', 'device', 'user_agent', 'quantities']`
+- data: Purchase data content.
+
+  - Allow fields: `['member_sn', 'datetime', 'transaction_id', 'transaction_revenue', 'products', 'products_quantity', 'coupon', 'source', 'device', 'user_agent', 'quantities']`
+  - Required fields: `member_sn`, `datetime`, `transaction_id` and `transaction_revenue`
 
 ## Example:
 

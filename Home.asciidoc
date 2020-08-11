@@ -41,3 +41,5 @@ http://usergram.omniscientai.com/docs/shopify-tag-app
 == Tool
 * https://www.convertonline.io/convert/query-string-to-json[Query String to JSON]
 
+== Browser support
+* https://support.google.com/analytics/answer/3541880?hl=en

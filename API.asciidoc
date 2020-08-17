@@ -76,7 +76,7 @@ window.i13n.dispatch('action', {
 | lazyKey  | text | lazyKey should use with "wait", 
 
 If not set lazyKey, action will become multiple lazy actions, else action will keep with lazyKey. 
-It is useful, when user will trigger same multiple times.
+It is useful, when user will trigger same event multiple times.
 
 | i13n | object | This is for beacon options, more detail could check following <<i13n>> options. 
 |===

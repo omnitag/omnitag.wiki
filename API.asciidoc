@@ -53,7 +53,8 @@ Example value: news/sports
 * Syntax
 ```
 window.i13n.dispatch('action', {
-   wait: 0,
+   wait: 0, // optional, start from 0
+   lazyKey: '[your-lazy-key]', // optional
    i13n: {
      action: 'something',
      p: 'Some page which u tracking',
@@ -71,7 +72,12 @@ window.i13n.dispatch('action', {
 [options="header"]
 |===
 | Key Name | type | Description 
-| wait | int | This action will keep in localstorage first and You decide wait how many times. If set to 0, it will go in next page directly. check <<product-clicks-with-wait>>
+| wait     | int | This action will keep in localstorage first and You decide wait how many times. If set to 0, it will go in next page directly. check <<product-clicks-with-wait>>
+| lazyKey  | text | lazyKey should use with "wait", 
+
+If not set lazyKey, action will become multiple lazy actions, else action will keep with lazyKey. 
+It is useful, when user will trigger same multiple times.
+
 | i13n | object | This is for beacon options, more detail could check following <<i13n>> options. 
 |===
 

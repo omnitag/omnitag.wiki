@@ -1078,3 +1078,6 @@ User Email: <input name="email" id="email" />
 Sometime page will jump to next page quickly. In that case, it could use <<windowi13ndispatch, wait>> parameter to handle it.
 
 Example for how to use wait <<product-clicks-with-wait>>
+
+== Confuse with action naming, where could get more explain?
+There are multiple languages explaining from link:https://developers.google.com/tag-manager/enhanced-ecommerce[google]. 

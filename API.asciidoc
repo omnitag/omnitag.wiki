@@ -1080,4 +1080,7 @@ Sometime page will jump to next page quickly. In that case, it could use <<windo
 Example for how to use wait <<product-clicks-with-wait>>
 
 == Confuse with action naming, where could get more explain?
-There are multiple languages explaining from link:https://developers.google.com/tag-manager/enhanced-ecommerce[google]. 
+There are multiple languages explaining from link:https://developers.google.com/tag-manager/enhanced-ecommerce[Google]. 
+
+== Want to know what exactly data will send to server?
+We implement same protocol with link:https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters[Google's Measurement Protocol]. 

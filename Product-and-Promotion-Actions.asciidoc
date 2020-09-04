@@ -2,4 +2,5 @@
 [options="header"]
 |===
 | Action Name | Full name | With Page View | With Event
-| click       | Product Clicks | | ✔ |
+| click       | Product Clicks | | ✔ 
+| detail      | Product Detail Impressions | ✔ | ✔ 

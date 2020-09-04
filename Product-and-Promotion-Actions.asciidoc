@@ -5,3 +5,4 @@
 | click       | Product Clicks | | ✔ 
 | detail      | Product Detail Impressions | ✔ | ✔ 
 | add         | Add to cart |  | ✔ 
+| remove      | Remove from cart |  | ✔ 

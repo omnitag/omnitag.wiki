@@ -1,5 +1,5 @@
 
 [options="header"]
 |===
-| Action Name | full name | With Page View | With Event
+| Action Name | Full name | With Page View | With Event
 | click       | Product Clicks | | ✔ |

@@ -4,3 +4,4 @@
 | Action Name | Full name | With Page View | With Event
 | click       | Product Clicks | | ✔ 
 | detail      | Product Detail Impressions | ✔ | ✔ 
+| add         | Add to cart |  | ✔ 

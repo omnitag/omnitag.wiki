@@ -6,6 +6,7 @@
 | detail          | Product Detail Impressions | ✔ | ✔ 
 | add             | Add to cart |  | ✔ 
 | remove          | Remove from cart |  | ✔ 
-| checkout        | Checkout | ✔ | ✔ 
-| checkout_option | Checkout | ✔ | ✔ 
+| checkout        | Checkout  | ✔ | ✔ 
+| checkout_option | Checkout  | ✔ | ✔ 
 | purchase        | Purchases | ✔ | ✔ 
+| refund          | Refunds   | ✔ | ✔ 

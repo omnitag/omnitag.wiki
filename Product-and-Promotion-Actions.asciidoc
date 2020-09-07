@@ -1,27 +1,38 @@
 
-== Product
+== Product Action
+
+https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#pa
 
 [options="header"]
 |===
 | Action Name (pa)| Full name | With Page View | With Event
 | click           | Product Clicks | | ✔ 
-| detail          | Product Detail Impressions | ✔ | ✔ 
+| detail          | Product Detail Impressions | ✔ | ✔  action=ViewContent
 | add             | Add to cart |  | ✔ 
 | remove          | Remove from cart |  | ✔ 
-| checkout        | Checkout  | ✔ | ✔ 
+| checkout        | Checkout  | ✔ | ✔  
 | checkout_option | Checkout  | ✔ | ✔ 
 | purchase        | Purchases | ✔ | ✔ 
 | refund          | Refunds   | ✔ | ✔ 
 |===
 
+== Product Impression
 
+https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#il_nm
 
+[options="header"]
+|===
+| Action Name     | Full name | With Page View | With Event
+| il<listIndex>nm | Product Impression | ✔ | ✔ action=ViewContent
+|===
 
 == Promotion
+
+https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#promoa
 
 [options="header"]
 |===
 | Action Name (promoa)| Full name | With Page View | With Event
-| view                |           | ✔              | ✔
+| view                |           | ✔              | ✔ action=ViewContent
 | click               |           |                | ✔
 |===

@@ -1,4 +1,6 @@
 
+== Product
+
 [options="header"]
 |===
 | Action Name     | Full name | With Page View | With Event
@@ -10,3 +12,10 @@
 | checkout_option | Checkout  | ✔ | ✔ 
 | purchase        | Purchases | ✔ | ✔ 
 | refund          | Refunds   | ✔ | ✔ 
+
+== Promotion
+[options="header"]
+|===
+| Action Name     | Full name | With Page View | With Event
+| view            |           | ✔              |✔
+| click           |           |                | ✔

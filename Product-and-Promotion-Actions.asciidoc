@@ -14,6 +14,7 @@
 | refund          | Refunds   | ✔ | ✔ 
 
 == Promotion
+
 [options="header"]
 |===
 | Action Name     | Full name | With Page View | With Event

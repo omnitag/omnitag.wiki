@@ -3,7 +3,7 @@
 
 [options="header"]
 |===
-| Action Name     | Full name | With Page View | With Event
+| Action Name (pa)| Full name | With Page View | With Event
 | click           | Product Clicks | | ✔ 
 | detail          | Product Detail Impressions | ✔ | ✔ 
 | add             | Add to cart |  | ✔ 
@@ -12,11 +12,16 @@
 | checkout_option | Checkout  | ✔ | ✔ 
 | purchase        | Purchases | ✔ | ✔ 
 | refund          | Refunds   | ✔ | ✔ 
+|===
+
+
+
 
 == Promotion
 
 [options="header"]
 |===
-| Action Name     | Full name | With Page View | With Event
-| view            |           | ✔              |✔
-| click           |           |                | ✔
+| Action Name (promoa)| Full name | With Page View | With Event
+| view                |           | ✔              | ✔
+| click               |           |                | ✔
+|===

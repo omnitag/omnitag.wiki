@@ -338,6 +338,49 @@ i13nPage: {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+=== Product Impressions (Lazy parameter with nextCallback)
+* Live Demo (v3): https://jsfiddle.net/qmwrys2a/
+```html
+<script>
+window.i13nData = {
+  tagId: "[your-tag-id]",
+  nextCallback: function () {
+    var impressions = [
+      {
+        name: "Triblend Android T-Shirt", // Name or ID is required.
+        id: "12345",
+        price: "15.25",
+        brand: "Google",
+        category: "Apparel",
+        variant: "Gray",
+        list: "Search Results",
+        position: 1,
+      },
+      {
+        name: "Same list T-Shirt",
+        id: "123455",
+        price: "15.25",
+        brand: "Google",
+        category: "Apparel",
+        variant: "Gray",
+        list: "Search Results",
+        position: 2,
+      },
+    ];
+    window.i13n.dispatch({
+      i13nPage: {
+        impressions: impressions,
+        p: "category list",
+        currencyCode: "TWD",
+      },
+    });
+  },
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
+
 == Product Clicks
 * Syntax
 ```

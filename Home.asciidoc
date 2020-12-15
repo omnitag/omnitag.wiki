@@ -43,3 +43,6 @@ http://usergram.omniscientai.com/docs/shopify-tag-app
 
 == Browser support
 * https://support.google.com/analytics/answer/3541880?hl=en
+
+
+image:https://circleci.com/gh/omnitag/omnitag.svg?style=svg[link="https://circleci.com/gh/omnitag/omnitag"]

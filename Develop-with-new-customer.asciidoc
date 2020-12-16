@@ -41,4 +41,5 @@ For deploy new script version
 ```
 ./compile.sh p release
 ```
-
+* Before release also need update version, it's benefit for debug.
+   * https://github.com/omnitag/omnitag/blob/master/src/tagBase.js#L16

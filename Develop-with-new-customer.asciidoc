@@ -21,4 +21,24 @@ toc::[]
 == 2. Create user new configure
 * cp src/user/test.ini src/user/[user-id].ini
 * support list
-https://developers.google.com/tag-manager/enhanced-ecommerce#data-layer
+https://github.com/omnitag/omnitag/wiki/API#what-kind-of-beacons-should-i-have-basic-beacons
+
+= compile.sh mode
+== Develop mode
+For develop only
+```
+./compile.sh
+```
+
+== Production mode
+For update user config
+```
+./compile.sh p
+```
+
+== Release mode
+For deploy new script version
+```
+./compile.sh p release
+```
+

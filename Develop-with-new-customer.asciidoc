@@ -2,10 +2,12 @@
 :toc-placement!:
 toc::[]
 
-= 1. Install charles
+
+= Get Start
+== 1. Install charles
 * https://www.charlesproxy.com/
 
-== ssl proxy
+=== ssl proxy
 * setup
 ** https://www.charlesproxy.com/documentation/proxying/ssl-proxying/
 * Add customer's host to ssl proxy
@@ -16,7 +18,7 @@ toc::[]
 ** ./compile.sh s
 * Pink any unused js, and map it to https://localhost:7000/assets/tagDev.bundle.js
 
-=== Create user new configure
+== 2. Create user new configure
 * cp src/user/test.ini src/user/[user-id].ini
 * support list
 https://developers.google.com/tag-manager/enhanced-ecommerce#data-layer

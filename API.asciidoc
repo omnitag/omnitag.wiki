@@ -94,13 +94,13 @@ It is useful, when user will trigger same event multiple times.
 | products | array | | related product list  <<products>>
 | impressions | array | | This is same with <<products>>. 
 
-When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>. 
+If choose send data with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>. 
 | detailProducts | array | | This is same with <<products>>. 
 
-When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
+If choose send data with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
 | promotions | array | | Web site internal promotions. 
 
-When use with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
+If choose send data with event, the action value should be "ViewContent", such as <<product-detail-impressions-through-event>>.
 | p | text | | *Page name* (or a Content Group) which you want to tracking. This will assign to products impression list automatically if products not assign list name.
 
 The value of a content group is hierarchical text delimited by '/".

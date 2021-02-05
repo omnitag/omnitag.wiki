@@ -96,8 +96,8 @@ window.i13nData = {
 ```
 
 ### 訂購完成頁
-Name: OmniSegment - Purchase
-Position: head
+* Name: OmniSegment - Purchase
+* Position: head
 ```
 <!-- OmniSegment -->
 <script>

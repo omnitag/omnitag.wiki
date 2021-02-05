@@ -32,8 +32,8 @@ window.i13nCurrency = '[website_currency_id]';
 ```
 
 ### 商品分類頁
-Name: OmniSegment - Impressions
-Position: body
+* Name: OmniSegment - Impressions
+* Position: body
 ```
 <!-- OmniSegment -->
 <script>

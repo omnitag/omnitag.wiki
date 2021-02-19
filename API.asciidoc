@@ -160,6 +160,7 @@ sample: <<purchases-beacon>>
 
   *Use with purchase.*
 | position | integer | | The product's position in a list or collection (e.g. 2).
+| image | text | | The product's image url. (e.g. http://test.com/prod.jpg).
 |===
 
 

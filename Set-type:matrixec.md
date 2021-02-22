@@ -1,3 +1,16 @@
+### 全站頁面
+* Name: Omnisegment - All Site
+* Position: head
+```
+<!-- Omnisegment -->
+<script>
+window.i13nUID = '[member_sn]';
+window.i13nCurrency = '[website_currency_id]';
+</script>
+<script defer src="https://omnitag.omniscientai.com/tag.js?id=rubys"></script>
+<!-- End Omnisegment -->
+```
+
 ### 加入購物車
 * Name: OmniSegment - AddToCart
 * Position: head
@@ -16,19 +29,6 @@ window.i13n &&
   });
 </script>
 <!-- End OmniSegment -->
-```
-
-### 全站頁面
-* Name: Omnisegment - All Site
-* Position: head
-```
-<!-- Omnisegment -->
-<script>
-window.i13nUID = '[member_sn]';
-window.i13nCurrency = '[website_currency_id]';
-</script>
-<script defer src="https://omnitag.omniscientai.com/tag.js?id=rubys"></script>
-<!-- End Omnisegment -->
 ```
 
 ### 商品分類頁

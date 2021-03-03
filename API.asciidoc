@@ -1105,6 +1105,7 @@ User Email: <input name="email" id="email" />
               action: 'CompleteRegistration',
               label: {
                 email: oEmail.value, // optional
+                disRegDate: 1, // optional
               },
             }
           }
@@ -1115,6 +1116,15 @@ User Email: <input name="email" id="email" />
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
+
+* options
+
+[options="header"]
+|===
+| Key Name | type | Description
+| email | text | audience email
+| disRegDate | boolean (0 or 1) | disabled auto record register date of an audience.
+|===
 
 = FAQ
 

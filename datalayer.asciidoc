@@ -54,9 +54,9 @@ See the API Page <https://github.com/omnitag/omnitag/wiki/API>
 == Product Impressions
 
 ```javascript
-dataLayer.push({ ecommerce: null });  // Clear the previous ecommerce object.
+dataLayer.push({ i13n: null });  // Clear the previous i13n object.
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
       p: 'category list', // Page Name
       uid: 'uid',  //  User ID is required if user has login
       currencyCode: 'TWD',
@@ -99,9 +99,9 @@ dataLayer.push({
 == Product Clicks
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     action: 'ClickProduct',
     uid: 'uid',  //  User ID is required if user has login
     p: 'Search Results',
@@ -125,9 +125,9 @@ dataLayer.push({
 == Product Detail Impressions
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: "ViewContent",
     fromP: "category list",
@@ -151,9 +151,9 @@ dataLayer.push({
 ** add to cart
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: 'AddToCart',
         products: [
@@ -175,9 +175,9 @@ dataLayer.push({
 ** remove from cart
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: 'RemoveFromCart',
         products: [
@@ -199,9 +199,9 @@ dataLayer.push({
 * Syntax
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: 'Checkout',
     stepOption: 'cash', //Any step data
@@ -225,9 +225,9 @@ dataLayer.push({
 * Syntax
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: "Purchase",
     purchaseId: "[your-purchaseId]",
@@ -247,9 +247,9 @@ dataLayer.push({
 * Syntax
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: "Refund",
     refundId: 'T12345' // Refund Transaction ID,
@@ -263,9 +263,9 @@ dataLayer.push({
 * Syntax
 
 ```javascript
-dataLayer.push({ ecommerce: null });
+dataLayer.push({ i13n: null });
 dataLayer.push({
-  'ecommerce': {
+  'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: "Search",
     label: {

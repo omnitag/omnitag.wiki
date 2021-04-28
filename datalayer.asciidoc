@@ -1,0 +1,276 @@
+
+1. Product Impressions
++
+Tracking Product list. Such as Home page, Category page or Search result page.
++
+sample code: <<product-impressions>>
++
+
+1. Product Clicks
++ 
+A user expresses interest in this particular product by clicking on the product listing to view more details.
++
+sample code: <<product-clicks>>
+
+1. Product Detail Impressions
++
+After clicking on the product listing, a user views the product details page.
++
+sample code: <<product-detail-impressions>>
+
+1. Add / Remove from Cart
++
+The user expresses intent to buy the item by adding it to a shopping cart.
++
+sample code: <<add-remove-from-cart>>
+
+1. Checkout
++
+Check user is ready to begin the checkout process.
++
+sample code: <<checkout>>
+
+1. Purchases and Refund
++
+User completes the checkout process and submits their purchase.
++
+sample code: <<purchases-beacon>>, <<refunds>>
+
+1. Complete Registration
++
+When user finish the registration.
++
+sample code: <<complete-registration>>
+
+1. Submit a search
++
+User use any web site search engine to search products.
++
+sample code: <<submit-a-search>>
+
+== More Information
+See the API Page <https://github.com/omnitag/omnitag/wiki/API>
+
+== Product Impressions
+
+```javascript
+dataLayer.push({ ecommerce: null });  // Clear the previous ecommerce object.
+dataLayer.push({
+  'ecommerce': {
+      p: 'category list', // Page Name
+      uid: 'uid',  //  User ID is required if user has login
+      currencyCode: 'TWD',
+      impressions: [
+        {
+          name: 'Triblend Android T-Shirt', // Name or ID is required.
+          id: '12345',
+          price: '15.25',
+          brand: 'Google',
+          category: 'Apparel',
+          variant: 'Gray',
+          list: 'Search Results',
+          position: 1,
+        },
+        {
+          name: 'Same list T-Shirt',
+          id: '123455',
+          price: '15.25',
+          brand: 'Google',
+          category: 'Apparel',
+          variant: 'Gray',
+          list: 'Search Results',
+          position: 2,
+        },
+        {
+          name: 'Donut Friday Scented T-Shirt',
+          id: '67890',
+          price: '33.75',
+          brand: 'Google',
+          category: 'Apparel',
+          variant: 'Black',
+          position: 1,
+        },
+      ],
+  }
+});
+```
+
+
+== Product Clicks
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    action: 'ClickProduct',
+    uid: 'uid',  //  User ID is required if user has login
+    p: 'Search Results',
+    products: [
+    {
+        name: 'Triblend Android T-Shirt', // Name or ID is required.
+        id: '12345',
+        price: '15.25',
+        brand: 'Google',
+        category: 'Apparel',
+        variant: 'Gray',
+        position: 1,
+    },
+    ],
+  }
+});
+```
+
+
+
+== Product Detail Impressions
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: "ViewContent",
+    fromP: "category list",
+    currencyCode: "TWD",
+    detailProducts: [
+    {
+        name: "Triblend Android T-Shirt", // Name or ID is required.
+        id: "12345",
+        price: "15.25",
+        brand: "Google",
+        category: "Apparel",
+        variant: "Gray"
+    }
+    ]
+  }
+});
+```
+
+== Add / Remove from Cart
+* Syntax
+** add to cart
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: 'AddToCart',
+        products: [
+            {
+            name: 'Triblend Android T-Shirt',
+            id: '12345',
+            price: '15.25',
+            brand: 'Google',
+            category: 'Apparel',
+            variant: 'Gray',
+            quantity: 1,
+            },
+        ],
+  }
+});
+
+```
+
+** remove from cart
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: 'RemoveFromCart',
+        products: [
+            {
+            name: 'Triblend Android T-Shirt',
+            id: '12345',
+            price: '15.25',
+            brand: 'Google',
+            category: 'Apparel',
+            variant: 'Gray',
+            quantity: 1,
+            },
+        ],
+  }
+});
+```
+
+== Checkout
+* Syntax
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: 'Checkout',
+    stepOption: 'cash', //Any step data
+    stepNo: 1, //your step no
+    products: [
+        {
+            name: 'Triblend Android T-Shirt',
+            id: '12345',
+            price: '15.25',
+            brand: 'Google',
+            category: 'Apparel',
+            variant: 'Gray',
+            quantity: 1,
+        },
+    ],
+  }
+});
+```
+
+== Purchases Beacon
+* Syntax
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: "Purchase",
+    purchaseId: "[your-purchaseId]",
+    affiliation: "Online Store",
+    revenue: "35.43", // Total transaction value (incl. tax and shipping)
+    tax: "4.90",
+    shipping: "5.99",
+    stepNo: 1, //your step no
+    coupon: "SUMMER_SALE",
+    products: [/*your products*/]
+  }
+});
+```
+* more options <https://github.com/omnitag/omnitag/wiki/API#purchases>
+
+== Refunds
+* Syntax
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: "Refund",
+    refundId: 'T12345' // Refund Transaction ID,
+    products: [/*your products*/]
+  }
+});
+
+```
+
+== Submit a search
+* Syntax
+
+```javascript
+dataLayer.push({ ecommerce: null });
+dataLayer.push({
+  'ecommerce': {
+    uid: 'uid',  //  User ID is required if user has login
+    action: "Search",
+    label: {
+      search_string: "[your-search-keyword]"
+    }
+  }
+});
+```

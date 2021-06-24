@@ -5,19 +5,7 @@ toc::[]
 = Tag Spec
 == Tag with CDN
 ```
-<script defer src="//omnitag.omniscientai.com/tag.js?id=your-id"></script>
-```
-
-== Tag inside JS
-```
-  (function() {
-    var doc = document;
-    var el = doc.createElement('script'); el.type = 'text/javascript';
-    el.async = true;
-    el.src = (('https:' == doc.location.protocol) ? 'https://' : 'http://') + 
-             'omnitag.omniscientai.com/tag.js?id=your-id';
-    var s = doc.getElementsByTagName('script')[0]; s.parentNode.insertBefore(el, s);
-  })();
+<script defer src="//omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
 == Tag inside JS (tag-app.js)

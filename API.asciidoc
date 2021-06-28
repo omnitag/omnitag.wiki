@@ -1,6 +1,61 @@
-:toc:
-:toc-placement!:
-toc::[]
+= What kind of beacons should I have?
+
+1. Product Impressions
++
+Tracking Product list. Such as Home page, Category page orr Search result page.
++
+sample code: <<product-impressions>>
++
+sample site: https://www.amazon.com/international-sales-offers/b/?node=15529609011["Amazon Product List"]
+
+1. Product Clicks
++ 
+A user expresses interest in this particular product by clicking on the product listing to view more details.
++
+sample code: <<product-clicks>>
+
+1. Product Detail Impressions
++
+After clicking on the product listing, a user views the product details page.
++
+sample code: <<product-detail-impressions>>
+
+1. Add / Remove from Cart
++
+The user expresses intent to buy the item by adding it to a shopping cart.
++
+sample code: <<add-remove-from-cart>>
+
+1. Checkout
++
+Check user is ready to begin the checkout process.
++
+sample code: <<checkout>>
+
+1. Purchases and Refund
++
+User completes the checkout process and submits their purchase.
++
+sample code: <<purchases-beacon>>, <<refunds>>
+
+1. Complete Registration
++
+When user finish the registration.
++
+sample code: <<complete-registration>>
+
+1. Integrate with MemberSN
++
+Mapping visit user with your web site member system.
+The membersn could be encode or plain, but it must be persistent and unique. 
++
+sample code: <<send-user-id>>
+
+1. Submit a search
++
+User use any web site search engine to search products.
++
+sample code: <<submit-a-search>>
 
 = Parameters Explain
 
@@ -162,67 +217,6 @@ sample: <<purchases-beacon>>
 | position | integer | | The product's position in a list or collection (e.g. 2).
 | image | text | | The product's image url. (e.g. http://test.com/prod.jpg).
 |===
-
-
-
-
-= What kind of beacons should I have? (Basic beacons)
-1. Product Impressions
-+
-Tracking Product list. Such as Home page, Category page orr Search result page.
-+
-sample code: <<product-impressions>>
-+
-sample site: https://www.amazon.com/international-sales-offers/b/?node=15529609011["Amazon Product List"]
-
-1. Product Clicks
-+ 
-A user expresses interest in this particular product by clicking on the product listing to view more details.
-+
-sample code: <<product-clicks>>
-
-1. Product Detail Impressions
-+
-After clicking on the product listing, a user views the product details page.
-+
-sample code: <<product-detail-impressions>>
-
-1. Add / Remove from Cart
-+
-The user expresses intent to buy the item by adding it to a shopping cart.
-+
-sample code: <<add-remove-from-cart>>
-
-1. Checkout
-+
-Check user is ready to begin the checkout process.
-+
-sample code: <<checkout>>
-
-1. Purchases and Refund
-+
-User completes the checkout process and submits their purchase.
-+
-sample code: <<purchases-beacon>>, <<refunds>>
-
-1. Complete Registration
-+
-When user finish the registration.
-+
-sample code: <<complete-registration>>
-
-1. Integrate with MemberSN
-+
-Mapping visit user with your web site member system.
-The membersn could be encode or plain, but it must be persistent and unique. 
-+
-sample code: <<send-user-id>>
-
-1. Submit a search
-+
-User use any web site search engine to search products.
-+
-sample code: <<submit-a-search>>
 
 = Beacon Examples
 == Send View Beacon With Content Group xxx

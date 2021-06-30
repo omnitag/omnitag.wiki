@@ -5,7 +5,7 @@ toc::[]
 = Tag Spec
 == Tag with CDN
 ```
-<script defer src="//omnitag.omniscientai.com/tag-app.js?id=your-tid"></script>
+<script defer src="//omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
 == Tag inside JS (tag-app.js)

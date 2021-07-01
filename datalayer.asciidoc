@@ -57,6 +57,7 @@ See the API Page <https://github.com/omnitag/omnitag/wiki/API>
 dataLayer.push({ i13n: null });  // Clear the previous i13n object.
 dataLayer.push({
   'i13n': {
+      action: 'ViewContent',
       p: 'category list', // Page Name
       uid: 'uid',  //  User ID is required if user has login
       currencyCode: 'TWD',

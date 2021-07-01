@@ -253,7 +253,7 @@ dataLayer.push({
   'i13n': {
     uid: 'uid',  //  User ID is required if user has login
     action: "Refund",
-    refundId: 'T12345' // Refund Transaction ID,
+    refundId: 'T12345', // Refund Transaction ID,
     products: [/*your products*/]
   }
 });

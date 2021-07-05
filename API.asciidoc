@@ -1039,8 +1039,7 @@ window.i13n.dispatch("action", {
   I13N: {
     action: "Lead",
     label: {
-      email: "[user.name@user-email-host.xxx]",
-      siteId: "[your-site-id]"
+      email: "[user.name@user-email-host.xxx]"
     }
   }
 });
@@ -1058,8 +1057,7 @@ window.i13n.dispatch("action", {
           I13N: {
             action: 'Lead',
             label: {
-              email: 'user.name@user-email-host.xxx',
-              siteId: 'your-site-id',
+              email: 'user.name@user-email-host.xxx'
             },
           }
         }
@@ -1098,8 +1096,7 @@ User Email: <input name="email" id="email" />
             I13N: {
               action: 'CompleteRegistration',
               label: {
-                email: oEmail.value, // optional
-                disRegDate: 1, // optional
+                email: oEmail.value
               },
             }
           }
@@ -1117,7 +1114,6 @@ User Email: <input name="email" id="email" />
 |===
 | Key Name | type | Description
 | email | text | audience email
-| disRegDate | boolean (0 or 1) | disabled auto record register date of an audience.
 |===
 
 = FAQ

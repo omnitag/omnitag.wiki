@@ -260,6 +260,23 @@ dataLayer.push({
 
 ```
 
+== Complete Registration
+* Syntax
+
+```javascript
+dataLayer.push({ i13n: null });
+dataLayer.push({
+  'i13n': {
+    uid: 'uid',  // * Uid is Required for Complete Registration Beacon
+    action: "CompleteRegistration",
+    label: {
+       email: email 
+    }
+  }
+});
+```
+
+
 == Submit a search
 * Syntax
 

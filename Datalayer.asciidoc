@@ -1,4 +1,12 @@
 
+
+1. PageView Beacon
++
+Send PageView in page being loaded (or reloaded) in a browser.
++
+sample code: <<send-pageview-beacon>>
++
+
 1. Product Impressions
 +
 Tracking Product list. Such as Home page, Category page or Search result page.
@@ -49,7 +57,21 @@ User use any web site search engine to search products.
 sample code: <<submit-a-search>>
 
 == More Information
-See the API Page <https://github.com/omnitag/omnitag/wiki/API>
+<https://github.com/omnitag/omnitag/wiki/API>
+
+
+== Send PageView Beacon 
+
+```html
+<script>
+window.i13nData = {
+  tagId: "[your-tid]",
+  uid: "[your-member-sn]",   // User ID is required if user has login
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
 
 == Product Impressions
 

@@ -85,8 +85,8 @@ dataLayer.push({
       currencyCode: 'TWD',
       impressions: [
         {
-          name: 'Triblend Android T-Shirt', // Name or ID is required.
-          id: '12345',
+          name: 'Triblend Android T-Shirt', // Name is required.
+          id: '12345', // ID is required.
           price: '15.25',
           brand: 'Google',
           category: 'Apparel',
@@ -130,8 +130,8 @@ dataLayer.push({
     p: 'Search Results',
     products: [
     {
-        name: 'Triblend Android T-Shirt', // Name or ID is required.
-        id: '12345',
+        name: 'Triblend Android T-Shirt', // Name is required.
+        id: '12345', // ID is required.
         price: '15.25',
         brand: 'Google',
         category: 'Apparel',
@@ -157,8 +157,8 @@ dataLayer.push({
     currencyCode: "TWD",
     detailProducts: [
     {
-        name: "Triblend Android T-Shirt", // Name or ID is required.
-        id: "12345",
+        name: "Triblend Android T-Shirt", // Name is required.
+        id: "12345", // ID is required.
         price: "15.25",
         brand: "Google",
         category: "Apparel",

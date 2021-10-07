@@ -690,7 +690,7 @@ i13nPage: {
             stepOption: '[any-step-data]',
             products: [/*products*/],
           }
-        );
+        });
 ```
 * Live Demo (v2): https://jsfiddle.net/39qakds7/
 ```html
@@ -814,7 +814,7 @@ Shipping:
             coupon: "SUMMER_SALE",
             products: [/*your products*/]
           }
-        );
+        });
 ```
 * more options <<purchases>>
 

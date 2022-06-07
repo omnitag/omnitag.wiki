@@ -6,7 +6,7 @@ Send PageView in page being loaded (or reloaded) in a browser.
 +
 sample code: <<Send PageView Beacon ( on page loaded )>>
 +
-sample code: <<SPA-based PageView ( History Change )>>
+sample code: <<SPA-based PageView ( history change )>>
 +
 
 1. Product Impressions
@@ -82,7 +82,7 @@ window.i13nData = {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
-=== SPA-based PageView ( History Change )
+=== SPA-based PageView ( history change )
 
 Send PageView manually.
 

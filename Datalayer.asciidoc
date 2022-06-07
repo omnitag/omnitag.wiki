@@ -66,7 +66,7 @@ sample code: <<add-to-wishlist>>
 <https://github.com/omnitag/omnitag/wiki/API>
 
 
-== Send PageView Beacon 
+== Send PageView Beacon ( on page loaded )
 
 ```html
 <script>
@@ -78,6 +78,19 @@ window.i13nData = {
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
+=== SPA-based PageView ( History Change )
+
+
+```javascript
+dataLayer.push({ i13n: null });
+dataLayer.push({
+  i13n: {
+    action: "View",
+    uid: "uid",  //  User ID is required if user has login
+  },
+});
+
+```
 
 == Product Impressions
 

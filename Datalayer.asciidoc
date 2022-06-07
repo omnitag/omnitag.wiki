@@ -4,7 +4,9 @@
 +
 Send PageView in page being loaded (or reloaded) in a browser.
 +
-sample code: <<send-pageview-beacon>>
+sample code: <<Send PageView Beacon ( on page loaded )>>
++
+sample code: <<SPA-based PageView ( History Change )>>
 +
 
 1. Product Impressions
@@ -68,6 +70,8 @@ sample code: <<add-to-wishlist>>
 
 == Send PageView Beacon ( on page loaded )
 
+Will send PageView automatically on page loaded.
+
 ```html
 <script>
 window.i13nData = {
@@ -80,6 +84,7 @@ window.i13nData = {
 
 === SPA-based PageView ( History Change )
 
+Send PageView manually.
 
 ```javascript
 dataLayer.push({ i13n: null });

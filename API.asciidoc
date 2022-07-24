@@ -232,9 +232,7 @@ i13nPage: {
 <script>
  window.i13nData = {
     tagId: '[your-tag-id]',
-    i13nPage: {
-      p: 'home' 
-    }
+    uid: "[your-member-sn]", 
 };
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>

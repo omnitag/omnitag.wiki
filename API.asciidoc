@@ -1125,7 +1125,7 @@ User Email: <input name="email" id="email" />
 ```javascript
 window.i13n.dispatch('action', {
   I13N: {
-    action: 'AddToCart',
+    action: 'AddToWishlist',
     products: [
         {
           name: 'Triblend Android T-Shirt',

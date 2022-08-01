@@ -1141,6 +1141,8 @@ window.i13n.dispatch('action', {
 }
 ```
 
+* Live Demo: https://jsfiddle.net/pjy4c9ak/
+
 = FAQ
 
 == Handle quick redirect

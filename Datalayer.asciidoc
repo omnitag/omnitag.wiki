@@ -1,10 +1,19 @@
 
+== Omnitag CDN 
+```html
+<script>
+window.i13nData = {
+  tagId: "[your-tid]",
+  uid: "[your-member-sn]",   // User ID is required if user has login
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
 
-1. PageView Beacon
+== API
+1. Send PageView
 +
-Send PageView in page being loaded (or reloaded) in a browser.
-+
-sample code: <<Send PageView Beacon ( on page loaded )>>
+Send PageView manually.
 +
 sample code: <<SPA-based PageView ( history change )>>
 +
@@ -66,21 +75,6 @@ sample code: <<add-to-wishlist>>
 
 == More Information
 <https://github.com/omnitag/omnitag/wiki/API>
-
-
-== Send PageView Beacon ( on page loaded )
-
-Will send PageView automatically on page loaded.
-
-```html
-<script>
-window.i13nData = {
-  tagId: "[your-tid]",
-  uid: "[your-member-sn]",   // User ID is required if user has login
-};
-</script>
-<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
-```
 
 === SPA-based PageView ( history change )
 

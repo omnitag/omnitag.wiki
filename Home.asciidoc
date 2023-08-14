@@ -4,12 +4,22 @@ toc::[]
 
 = Tag Spec
 == Tag with CDN
-```
-<script defer src="//omnitag.omniscientai.com/tag-app.js"></script>
+```html
+<script>
+window.i13nData = {
+  tagId: "[your-tid]",
+  uid: "[your-member-sn]",   // User ID is required if user has login
+  aiRecommender: {
+    enabled: boolean; // default false
+    platformType: "shopline" | "91app" | "cyberbiz" | "custom" | undefined; // default undefined
+  } // default undefined
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
 
 == Tag inside JS (tag-app.js)
-```
+```javascript
   (function() {
     var doc = document;
     var el = doc.createElement('script'); el.type = 'text/javascript';
@@ -25,9 +35,6 @@ http://usergram.omniscientai.com/docs/gtm
 
 == Integrate with shopify
 http://usergram.omniscientai.com/docs/shopify-tag-app
-
-== Tool
-* https://www.convertonline.io/convert/query-string-to-json[Query String to JSON]
 
 == Browser support
 * https://support.google.com/analytics/answer/3541880?hl=en

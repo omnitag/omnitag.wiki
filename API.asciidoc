@@ -1,4 +1,22 @@
-= What kind of beacons should I have?
+
+= Omnitag CDN 
+
+```html
+<script>
+window.i13nData = {
+  tagId: "[your-tid]",
+  uid: "[your-member-sn]",   // User ID is required if user has login
+  aiRecommender: {
+    enabled: boolean; // default false
+    platformType: "shopline" | "91app" | "cyberbiz" | "custom" | undefined; // default undefined
+  } // default undefined
+};
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+```
+
+
+== What kind of beacons should I have?
 
 1. Product Impressions
 +

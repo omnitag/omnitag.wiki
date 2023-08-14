@@ -2,7 +2,7 @@
 
 1. Product Impressions
 +
-Tracking Product list. Such as Home page, Category page orr Search result page.
+Tracking Product list. Such as Home page, Category page or Search result page.
 +
 sample code: <<product-impressions>>
 +
@@ -25,6 +25,12 @@ sample code: <<product-detail-impressions>>
 The user expresses intent to buy the item by adding it to a shopping cart.
 +
 sample code: <<add-remove-from-cart>>
+
+1. Add to Wishlist
++
+The users expresse intent to save products they're interested in for future consideration.
++
+sample code: <<add-to-wishlist>>
 
 1. Checkout
 +
@@ -56,12 +62,6 @@ sample code: <<send-user-id>>
 User use any web site search engine to search products.
 +
 sample code: <<submit-a-search>>
-
-1. Add to Wishlist
-+
-The user expresses intent to buy the item by adding it to a wishlist.
-+
-sample code: <<add-to-wishlist>>
 
 = Parameters Explain
 
@@ -238,7 +238,9 @@ i13nPage: {
 <script>
  window.i13nData = {
     tagId: '[your-tag-id]',
-    uid: "[your-member-sn]", 
+    i13nPage: {
+      p: 'home' 
+    }
 };
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
@@ -611,6 +613,52 @@ window.i13nData = {
 </script>
 <script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
 ```
+
+== Add to Wishlist
+* Syntax
+
+```javascript
+window.i13n.dispatch('action', {
+    I13N: {
+    action: 'AddToWishlist',
+    products: [/*your products*/]
+    }
+}
+```
+
+```html
+<button id="add">Add To Wishlist</button>
+<script>
+  window.i13nData = {
+    tagId: "OA-test",
+    nextCallback: function () {
+      var oAdd = document.getElementById("add");
+
+      oAdd.addEventListener("click", function () {
+        window.i13n.dispatch("action", {
+          I13N: {
+            action: "AddToWishlist",
+            products: [
+              {
+                name: "Triblend Android T-Shirt",
+                id: "12345",
+                price: "15.25",
+                brand: "Google",
+                category: "Apparel",
+                variant: "Gray",
+                quantity: 1,
+              },
+            ],
+          },
+        });
+      });
+    },
+  };
+</script>
+<script async src="https://omnitag.omniscientai.com/tag-app.js"></script>
+
+```
+
 
 == Promotion Impressions
 * Syntax
@@ -1119,29 +1167,6 @@ User Email: <input name="email" id="email" />
 | Key Name | type | Description
 | email | text | audience email
 |===
-
-=== Add to Wishlist
-* Syntax
-```javascript
-window.i13n.dispatch('action', {
-  I13N: {
-    action: 'AddToWishlist',
-    products: [
-        {
-          name: 'Triblend Android T-Shirt',
-          id: '12345',
-          price: '15.25',
-          brand: 'Google',
-          category: 'Apparel',
-          variant: 'Gray',
-          quantity: 1,
-        },
-    ],
-  }
-}
-```
-
-* Live Demo: https://jsfiddle.net/pjy4c9ak/
 
 = FAQ
 

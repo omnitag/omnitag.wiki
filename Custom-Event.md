@@ -39,21 +39,25 @@ Event Value 事件參數，支援三種資料型態
     });
 ```
 
-訂位資訊事件
+## dataLayer 埋碼範例
 
 ```js
-        dispatch("action", {
-          I13N: {
-            category: "Ecommerce",
-            action: "Reservation",
-            value: JSON.stringify({
-              NumberOfReservations: 1,
-              RestaurantBranch: "信義門市",
-              ReservationDate: 2023-06-07T06:09:29.167342+00:00,
-            }),
-          },
-        });
+dataLayer.push({ i13n: null });
+dataLayer.push({
+  'i13n': {
+    uid: 'uid',  //  User ID is required if user has login
+    category: "Ecommerce",
+    action: "Reservation", // your custom event
+    value: JSON.stringify({
+      NumberOfReservations: 1,
+      RestaurantBranch: "信義門市",
+      ReservationDate: 2023-08-30T06:09:29+08:00,
+    }),
+  }
+});
+        
 ```
+
 
 ### 瀏覽紀錄
 ![截圖 2023-06-07 下午3 47 23](https://github.com/beBit-tech/omnitag/assets/32828379/47b09f59-30af-4054-898d-da2d0b0a59fa)

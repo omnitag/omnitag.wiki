@@ -11,7 +11,7 @@ Ensure that you do not make any modifications to the file, either in terms of co
 
 ### Upload the file to your server
 
- Place the omni-service-worker.js file in the root directory of your web application. For example, if your website is hosted at https://example.com, the service worker file should be accessible at https://example.com/service-worker.js. 
+ Place the omni-service-worker.js file in the root directory of your web application. For example, if your website is hosted at `https://example.com`, the service worker file should be accessible at `https://example.com/omni-service-worker.js`. 
 
 - Ensure that the directory of the file is publicly accessible.
 - Make sure your website is served over HTTPS.

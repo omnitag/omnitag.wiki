@@ -6,6 +6,7 @@
 window.i13nData = {
   tagId: "[your-tid]",
   uid: "[your-member-sn]",   // User ID is required if user has login
+  clientId: '[your-custom-client-id]', // Optional: System generates a clientId automatically and stores it in cookies. Override only if necessary.
   aiRecommender: {
     enabled: boolean; // default false
     platformType: "shopline" | "91app" | "cyberbiz" | "custom" | undefined; // default undefined
@@ -85,10 +86,11 @@ sample code: <<submit-a-search>>
 
 == window.i13nData
 * Syntax
-```
+```javascript
 window.i13nData = {
     tagId: '[your-tag-id]',
     uid: '[your-member-sn]',
+    clientId: '[your-custom-client-id]', // Optional: System generates a clientId automatically and stores it in cookies. Override only if necessary.
     i13nPage: {},
     nextCallback: function() {}
 };
@@ -100,6 +102,7 @@ window.i13nData = {
 | Key Name | type | Description
 | tagId | text | tracking tag id
 | uid | text | send back the user's membersn check <<send-user-id>>
+| clientId | text | Client ID, serving as an identifier for session tracking. This field is optional and is typically stored in cookies, allowing the system to generate and manage it automatically for each browser session. If you wish to customize or override the default clientId stored in cookies, you can specify your custom ID here.
 | i13nPage | array | page view options, more detail could check following <<i13nPage>> options.
 | nextCallback | function | This callback function will execute after tag_app.js library is ready, so it's possible run before page onload.
 

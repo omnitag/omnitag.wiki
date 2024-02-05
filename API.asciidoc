@@ -325,7 +325,7 @@ i13nPage: {
       currencyCode: 'TWD',
       impressions: [
         {
-          name: 'Triblend Android T-Shirt', // Name or ID is required.
+          name: 'Triblend Android T-Shirt', // Name and ID both required.
           id: '12345',
           price: '15.25',
           brand: 'Google',

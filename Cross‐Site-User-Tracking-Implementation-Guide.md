@@ -20,7 +20,9 @@ https://www.yourecommercesite.com/?rcid=rcid
 
 **User Identification**: When a user, already logged into the e-commerce site, clicks on a link with the `rcid` parameter from an external site, their activity is linked back to their e-commerce account, enabling the tracking of their journey from the external site.
 
-### user's browsing data
+### Browsing history
+
+You can find the incoming data in OmniSegment under the customer page, in the corresponding user details, and browsing history.
 
 #### external sites
 

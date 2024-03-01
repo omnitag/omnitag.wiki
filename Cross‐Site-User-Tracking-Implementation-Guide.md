@@ -1,14 +1,19 @@
-This document outlines the process for implementing cross-site tracking to monitor customer traffic from external sites, such as blogs, to an e-commerce platform using OmniTag.
+To track the flow of customers from external websites (like blogs) to your e-commerce site without requiring users to log in on those external sites, you'll need to append a unique referral code identifier (rcid) to the URLs linking back to your e-commerce platform. 
 
-### Tracking User Flow from External Sites
 
-To identify users coming from external sites without requiring them to login on those sites, the following mechanism is used:
+### Appending the rcid to URLs
 
-**URL Parameter (rcid)**: A unique referral code identifier (`rcid`) is appended to URLs on external sites that link back to the e-commerce platform. This `rcid` can be generated using `window.i13nData.getClientId()`.
+By appending the rcid to the URLs, the e-commerce platform can track the user's journey from the external site to the platform, linking their browsing activity to their e-commerce account.
 
 ```javascript
 const rcid = window.i13nData.getClientId()
 ```
+```ruby
+https://www.yourecommercesite.com/?rcid=rcid
+
+```
+
+### Tracking User Flow from External Sites
 
 **User Identification**: When a user, already logged into the e-commerce site, clicks on a link with the `rcid` parameter from an external site, their activity is linked back to their e-commerce account, enabling the tracking of their journey from the external site.
 

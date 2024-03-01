@@ -8,6 +8,9 @@ By appending the rcid to the URLs, the e-commerce platform can track the user's 
 ```javascript
 const rcid = window.i13nData.getClientId()
 ```
+
+The process involves modifying the URLs to include the rcid as a query parameter, like so:
+
 ```ruby
 https://www.yourecommercesite.com/?rcid=rcid
 

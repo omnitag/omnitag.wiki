@@ -4,7 +4,11 @@
 ## 設定
 系統的設定頁面中的「自定義事件」，設定所需要擴增的事件名稱、事件參數及格式
 
-![截圖 2023-06-07 下午3 52 07](https://github.com/beBit-tech/omnitag/assets/32828379/4024c164-43c7-493b-98db-e45ea1883979)
+![截圖 2024-03-11 晚上7 35 46](https://github.com/beBit-tech/omnitag/assets/32828379/f6359df1-8d48-483d-91a2-e555c15c216d)
+
+
+### Module permission
+CustomEvent
 
 ## 資料格式
 
@@ -19,23 +23,34 @@ Event Value 事件參數，支援三種資料型態
 
 ## 埋碼範例
 
-課程資訊事件
+#### 不帶入參數
 
 ```js
     dispatch("action", {
       I13N: {
         category: "Ecommerce",
-        action: "CourseInfo",
-        value: JSON.stringify({
-          PagesOfViewed: 1,
-          CourseName: "yoga",
-          CourseDate: 2023-06-07T06:09:29.167342+00:00,
-        }),
+        action: "clickProductInfo"
       },
     });
 ```
 
-訂位資訊事件
+#### 帶入單一參數
+
+```js
+        dispatch("action", {
+          I13N: {
+            category: "Ecommerce",
+            action: "paymentMode",
+            value: "applePay"
+          },
+        });
+```
+
+#### 帶入多個參數
+
+> [!Note]
+> 當傳遞多個參數時，系統僅支持單層物件結構。這表示所有參數都應直接位於該物件的頂層，而不應嵌套在子物件內。
+
 
 ```js
         dispatch("action", {

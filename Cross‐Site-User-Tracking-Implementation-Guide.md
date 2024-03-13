@@ -6,7 +6,7 @@ To track the flow of customers from external websites (like blogs) to your e-com
 By appending the rcid to the URLs, the e-commerce platform can track the user's journey from the external site to the platform, linking their browsing activity to their e-commerce account.
 
 ```javascript
-const rcid = window.i13nData.getClientId()
+const rcid = window.i13n.getClientId()
 ```
 
 The process involves modifying the URLs to include the rcid as a query parameter, like so:

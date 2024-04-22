@@ -7,8 +7,8 @@
     uid: "[your-member-sn]",   // User ID is required if user has login
     clientId: '[your-custom-client-id]', // Optional: System generates a clientId automatically and stores it in cookies. Override only if necessary.
     aiRecommender: {
-      enabled: boolean; // default false
-      platformType: "shopline" | "91app" | "cyberbiz" | "custom" | undefined; // default undefined
+      enabled: boolean, // default false
+      platformType: "shopline" | "91app" | "cyberbiz" | "custom" | undefined, // default undefined
     } // default undefined
   };
 </script>

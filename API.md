@@ -4,7 +4,7 @@
 <script>
   window.i13nData = {
     tagId: "[your-tid]",  // e.g. "OA-12345678"
-    uid: "[your-member-sn]",   // User ID is required if user has login
+    uid: "[your-member-sn]",  // 🔴IMPORTANT❗🔴: User ID is required if user has login
     clientId: '[your-custom-client-id]', // Optional: System generates a clientId automatically and stores it in cookies. Override only if necessary.
     aiRecommender: {
       enabled: boolean, // default false
@@ -90,7 +90,7 @@ There are three types of Beacon, include **Impression**, **Action**, and **Other
   ```javascript
   window.i13nData = {
     tagId: "[your-tid]",
-    uid: "[your-member-sn]",
+    uid: "[your-member-sn]",  // 🔴IMPORTANT❗🔴: User ID is required if user has login
     clientId: "[your-custom-client-id]", // Optional: System generates a clientId automatically and stores it in cookies. Override only if necessary.
     i13nPage: {},
     nextCallback: function () {},
@@ -1123,7 +1123,8 @@ There are two ways to implement Product detail impression. One is through event 
       var userid = "xxx-001";
       window.i13nData = {
         tagId: "[your-tid]",
-        uid: userid,
+        uid: userid, // 🔴IMPORTANT❗🔴: User ID is required if user has login
+
       };
     })();
   </script>

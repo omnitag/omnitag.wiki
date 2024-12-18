@@ -14,11 +14,12 @@ CustomEvent
 
 Event Value 事件參數，支援三種資料型態
 
-| Data Type | Example | Note |
-| :---         |     :---:      |          ---: |
-| string   | "yoga"     |     |
-| number     | 1       |       |
-| dateTime     | 2023-06-07T06:09:29.167342+00:00       |  需要時區資訊，格式務必正確   |
+| Data Type | Example                            | Note                       |
+| :-------- | :--------------------------------: | :------------------------- |
+| string    | "yoga"                             |                            |
+| number    | 1                                  |                            |
+| dateTime  | "2023-06-07T06:09:29.167342+00:00" | 需要時區資訊，格式務必正確 |
+| date      | "2024-12-18"                       |                            |
 
 
 ## 埋碼範例
@@ -26,24 +27,24 @@ Event Value 事件參數，支援三種資料型態
 #### 不帶入參數
 
 ```js
-    dispatch("action", {
-      I13N: {
-        category: "Ecommerce",
-        action: "clickProductInfo"
-      },
-    });
+dispatch("action", {
+  I13N: {
+    category: "Ecommerce",
+    action: "clickProductInfo"
+  },
+});
 ```
 
 #### 帶入單一參數
 
 ```js
-        dispatch("action", {
-          I13N: {
-            category: "Ecommerce",
-            action: "paymentMode",
-            value: "applePay"
-          },
-        });
+dispatch("action", {
+  I13N: {
+    category: "Ecommerce",
+    action: "paymentMode",
+    value: "applePay"
+  },
+});
 ```
 
 #### 帶入多個參數
@@ -53,17 +54,18 @@ Event Value 事件參數，支援三種資料型態
 
 
 ```js
-        dispatch("action", {
-          I13N: {
-            category: "Ecommerce",
-            action: "Reservation",
-            value: JSON.stringify({
-              NumberOfReservations: 1,
-              RestaurantBranch: "信義門市",
-              ReservationDate: 2023-06-07T06:09:29.167342+00:00,
-            }),
-          },
-        });
+dispatch("action", {
+  I13N: {
+    category: "Ecommerce",
+    action: "Reservation",
+    value: JSON.stringify({
+      NumberOfReservations: 1,
+      RestaurantBranch: "信義門市",
+      ReservationDate: "2023-06-07T06:09:29.167342+00:00",
+      DiningDate: "2023-06-07"
+    }),
+  },
+});
 ```
 
 ### 瀏覽紀錄

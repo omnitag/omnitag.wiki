@@ -372,9 +372,9 @@ dataLayer.push({
     value: JSON.stringify({
       NumberOfReservations: 1,
       RestaurantBranch: "信義門市",
-      ReservationDate: 2023-08-30T06:09:29+08:00,
+      ReservationDate: "2023-06-07T06:09:29.167342+00:00",
+      DiningDate: "2023-06-07",
     }),
   }
 });
-
 ```

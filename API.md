@@ -5,8 +5,9 @@
   window.i13nData = {
     tagId: "[your-tid]",  // e.g. "OA-12345678"
     uid: "[your-member-sn]",  // 🔴IMPORTANT❗🔴: User ID is required if user has login
+
     clientId: '[your-custom-client-id]', // Optional: System generates a clientId automatically and stores it in cookies. Override only if necessary.
-    aiRecommender: {
+    aiRecommender: { // Optional
       enabled: boolean, // default false
       platformType: "shopline" | "91app" | "cyberbiz" | "custom" | undefined, // default undefined
     } // default undefined

@@ -48,5 +48,24 @@
 </platform>
 ```
 
+2. Content-Security-Policy（CSP）設定
 
+顯示 iframe 的 api response Header 需要根據 app 的 url protocol 設定 EMBED_CONTENT_SECURITY_POLICY，讓 app 正確顯示 iframe
+
+```PYTHON
+# frontpage/views.py
+
+EMBED_CONTENT_SECURITY_POLICY = "frame-ancestors file://* app://* *;"
+
+@method_decorator(xframe_options_exempt, name="dispatch")
+class EmbedPage(TemplateView):
+    template_name = "embed.html"
+
+    @method_decorator(never_cache)
+    def dispatch(self, request, *args, **kwargs):  # noqa: ANN201, ANN001, ANN002, ANN003
+        response = super().dispatch(request, *args, **kwargs)
+        response["Content-Security-Policy"] = EMBED_CONTENT_SECURITY_POLICY
+        return response
+
+```
 

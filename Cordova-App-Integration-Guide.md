@@ -2,7 +2,7 @@
 ### App 端環境設定 (Cordova / WebView)
 
 1. 設定 config.xml
-- Purpose： 允許 WebView / iframe 正常載入 omnitag 
+- Purpose： 允許 WebView 正常載入 omnitag 
 ```xml
 <!-- Required to allow iframe to load remote URLs -->
 <allow-navigation href="https://analytics.omniscientai.com/*" />

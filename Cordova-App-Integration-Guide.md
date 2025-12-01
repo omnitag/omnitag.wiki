@@ -43,7 +43,7 @@
 
 2. Content-Security-Policy（CSP）設定
 
-顯示 iframe 的 api response Header 需要根據 app 的 url protocol 設定 EMBED_CONTENT_SECURITY_POLICY，讓 app 正確顯示 iframe
+顯示 iframe 的 api response Header 需要根據 app 實際運作時的 window.location.origin 設定 EMBED_CONTENT_SECURITY_POLICY，讓 app 正確顯示 iframe
 
 ```PYTHON
 # frontpage/views.py
